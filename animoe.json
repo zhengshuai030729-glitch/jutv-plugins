@@ -1,0 +1,643 @@
+{
+  "manifest": {
+    "id": "org.animoe.anime",
+    "name": "Animoe动漫",
+    "version": "1.1.1",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "Animoe动漫 animoe.org 声明式 JSON 版：连载/完结/剧场版一级+类型二级、年份/排序筛选、首页板块、详情多线路选集、播放页 player_aaaa 直链（enc! 加密 m3u8 由聚视TV v1.3.2+ 客户端解密）；搜索走站内 suggest 接口（搜索页有系统安全验证）",
+    "minAppVersion": "1.3.2",
+    "permissions": {
+      "domains": [
+        "animoe.org",
+        "*.animoe.org",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.fengbao15.com",
+        "*.yzzy33-play.vip",
+        "*.yzzy37-play.vip",
+        "*.fengbao14.com",
+        "*.fengbao15.com",
+        "*.phimgood.com",
+        "*.lfthirtytwo.com",
+        "lain.bgm.tv",
+        "*.themoviedb.org",
+        "github.elemecdn.com",
+        "*.music.126.net"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://animoe.org"
+      }
+    ]
+  },
+  "baseUrl": "https://animoe.org",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://animoe.org/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "20",
+            "name": "连载中",
+            "children": [
+              {
+                "id": "20/class/原创",
+                "name": "原创"
+              },
+              {
+                "id": "20/class/漫改",
+                "name": "漫改"
+              },
+              {
+                "id": "20/class/异世界",
+                "name": "异世界"
+              },
+              {
+                "id": "20/class/泡面番",
+                "name": "泡面番"
+              },
+              {
+                "id": "20/class/奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "20/class/战斗",
+                "name": "战斗"
+              },
+              {
+                "id": "20/class/日常",
+                "name": "日常"
+              },
+              {
+                "id": "20/class/后宫",
+                "name": "后宫"
+              },
+              {
+                "id": "20/class/百合",
+                "name": "百合"
+              },
+              {
+                "id": "20/class/治愈",
+                "name": "治愈"
+              },
+              {
+                "id": "20/class/校园",
+                "name": "校园"
+              },
+              {
+                "id": "20/class/恋爱",
+                "name": "恋爱"
+              },
+              {
+                "id": "20/class/游戏改",
+                "name": "游戏改"
+              },
+              {
+                "id": "20/class/轻改",
+                "name": "轻改"
+              },
+              {
+                "id": "20/class/青春",
+                "name": "青春"
+              },
+              {
+                "id": "20/class/催泪",
+                "name": "催泪"
+              },
+              {
+                "id": "20/class/音乐",
+                "name": "音乐"
+              },
+              {
+                "id": "20/class/偶像",
+                "name": "偶像"
+              },
+              {
+                "id": "20/class/悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "20/class/GAL改",
+                "name": "GAL改"
+              },
+              {
+                "id": "20/class/科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "20/class/推理",
+                "name": "推理"
+              },
+              {
+                "id": "20/class/萝莉",
+                "name": "萝莉"
+              },
+              {
+                "id": "20/class/热血",
+                "name": "热血"
+              },
+              {
+                "id": "20/class/猎奇",
+                "name": "猎奇"
+              },
+              {
+                "id": "20/class/冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "20/class/励志",
+                "name": "励志"
+              },
+              {
+                "id": "20/class/机战",
+                "name": "机战"
+              },
+              {
+                "id": "20/class/致郁",
+                "name": "致郁"
+              },
+              {
+                "id": "20/class/剧情",
+                "name": "剧情"
+              }
+            ],
+            "filters": {
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ],
+              "排序": [
+                {
+                  "name": "时间排序",
+                  "value": "time"
+                },
+                {
+                  "name": "人气排序",
+                  "value": "hits"
+                },
+                {
+                  "name": "评分排序",
+                  "value": "score"
+                }
+              ]
+            }
+          },
+          {
+            "id": "21",
+            "name": "已完结",
+            "children": [
+              {
+                "id": "21/class/原创",
+                "name": "原创"
+              },
+              {
+                "id": "21/class/漫改",
+                "name": "漫改"
+              },
+              {
+                "id": "21/class/异世界",
+                "name": "异世界"
+              },
+              {
+                "id": "21/class/泡面番",
+                "name": "泡面番"
+              },
+              {
+                "id": "21/class/奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "21/class/战斗",
+                "name": "战斗"
+              },
+              {
+                "id": "21/class/日常",
+                "name": "日常"
+              },
+              {
+                "id": "21/class/后宫",
+                "name": "后宫"
+              },
+              {
+                "id": "21/class/百合",
+                "name": "百合"
+              },
+              {
+                "id": "21/class/治愈",
+                "name": "治愈"
+              },
+              {
+                "id": "21/class/校园",
+                "name": "校园"
+              },
+              {
+                "id": "21/class/恋爱",
+                "name": "恋爱"
+              },
+              {
+                "id": "21/class/游戏改",
+                "name": "游戏改"
+              },
+              {
+                "id": "21/class/轻改",
+                "name": "轻改"
+              },
+              {
+                "id": "21/class/青春",
+                "name": "青春"
+              },
+              {
+                "id": "21/class/催泪",
+                "name": "催泪"
+              },
+              {
+                "id": "21/class/音乐",
+                "name": "音乐"
+              },
+              {
+                "id": "21/class/偶像",
+                "name": "偶像"
+              },
+              {
+                "id": "21/class/悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "21/class/GAL改",
+                "name": "GAL改"
+              },
+              {
+                "id": "21/class/科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "21/class/推理",
+                "name": "推理"
+              },
+              {
+                "id": "21/class/萝莉",
+                "name": "萝莉"
+              },
+              {
+                "id": "21/class/热血",
+                "name": "热血"
+              },
+              {
+                "id": "21/class/猎奇",
+                "name": "猎奇"
+              },
+              {
+                "id": "21/class/冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "21/class/励志",
+                "name": "励志"
+              },
+              {
+                "id": "21/class/机战",
+                "name": "机战"
+              },
+              {
+                "id": "21/class/致郁",
+                "name": "致郁"
+              },
+              {
+                "id": "21/class/剧情",
+                "name": "剧情"
+              }
+            ],
+            "filters": {
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ],
+              "排序": [
+                {
+                  "name": "时间排序",
+                  "value": "time"
+                },
+                {
+                  "name": "人气排序",
+                  "value": "hits"
+                },
+                {
+                  "name": "评分排序",
+                  "value": "score"
+                }
+              ]
+            }
+          },
+          {
+            "id": "23",
+            "name": "剧场版",
+            "children": [
+              {
+                "id": "23/class/原创",
+                "name": "原创"
+              },
+              {
+                "id": "23/class/漫改",
+                "name": "漫改"
+              },
+              {
+                "id": "23/class/异世界",
+                "name": "异世界"
+              },
+              {
+                "id": "23/class/泡面番",
+                "name": "泡面番"
+              },
+              {
+                "id": "23/class/奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "23/class/战斗",
+                "name": "战斗"
+              },
+              {
+                "id": "23/class/日常",
+                "name": "日常"
+              },
+              {
+                "id": "23/class/后宫",
+                "name": "后宫"
+              },
+              {
+                "id": "23/class/百合",
+                "name": "百合"
+              },
+              {
+                "id": "23/class/治愈",
+                "name": "治愈"
+              },
+              {
+                "id": "23/class/校园",
+                "name": "校园"
+              },
+              {
+                "id": "23/class/恋爱",
+                "name": "恋爱"
+              },
+              {
+                "id": "23/class/游戏改",
+                "name": "游戏改"
+              },
+              {
+                "id": "23/class/轻改",
+                "name": "轻改"
+              },
+              {
+                "id": "23/class/青春",
+                "name": "青春"
+              },
+              {
+                "id": "23/class/催泪",
+                "name": "催泪"
+              },
+              {
+                "id": "23/class/音乐",
+                "name": "音乐"
+              },
+              {
+                "id": "23/class/偶像",
+                "name": "偶像"
+              },
+              {
+                "id": "23/class/悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "23/class/GAL改",
+                "name": "GAL改"
+              },
+              {
+                "id": "23/class/科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "23/class/推理",
+                "name": "推理"
+              },
+              {
+                "id": "23/class/萝莉",
+                "name": "萝莉"
+              },
+              {
+                "id": "23/class/热血",
+                "name": "热血"
+              },
+              {
+                "id": "23/class/猎奇",
+                "name": "猎奇"
+              },
+              {
+                "id": "23/class/冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "23/class/励志",
+                "name": "励志"
+              },
+              {
+                "id": "23/class/机战",
+                "name": "机战"
+              },
+              {
+                "id": "23/class/致郁",
+                "name": "致郁"
+              },
+              {
+                "id": "23/class/剧情",
+                "name": "剧情"
+              }
+            ],
+            "filters": {
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ],
+              "排序": [
+                {
+                  "name": "时间排序",
+                  "value": "time"
+                },
+                {
+                  "name": "人气排序",
+                  "value": "hits"
+                },
+                {
+                  "name": "评分排序",
+                  "value": "score"
+                }
+              ]
+            }
+          }
+        ],
+        "items": {
+          "list": "css:a.module-poster-item",
+          "fields": {
+            "id": "attr:href | split(/,-1) | split(.,0)",
+            "title": "attr:title",
+            "poster": "css:img@attr:data-original",
+            "remarks": "css:.module-item-note@text",
+            "score": "css:.module-item-douban@text"
+          }
+        },
+        "sections": {
+          "list": "css:div.module",
+          "fields": {
+            "name": "re:module-title\\\"><a[^>]*>([^<]+)<",
+            "items": {
+              "list": "css:a.module-poster-item",
+              "fields": {
+                "id": "attr:href | split(/,-1) | split(.,0)",
+                "title": "attr:title",
+                "poster": "css:img@attr:data-original",
+                "remarks": "css:.module-item-note@text",
+                "score": "css:.module-item-douban@text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/show/{catId}[/year/{年份}][/by/{排序}]/page/{page}.html",
+      "extract": {
+        "items": {
+          "list": "css:a.module-poster-item",
+          "fields": {
+            "id": "attr:href | split(/,-1) | split(.,0)",
+            "title": "attr:title",
+            "poster": "css:img@attr:data-original",
+            "remarks": "css:.module-item-note@text",
+            "score": "css:.module-item-douban@text"
+          }
+        }
+      }
+    },
+    "search": {
+      "url": "/index.php/ajax/suggest?mid=1&wd={keyword}&limit=100",
+      "headers": {
+        "X-Requested-With": "XMLHttpRequest"
+      },
+      "extract": {
+        "items": {
+          "list": "$.list[*]",
+          "fields": {
+            "id": "$.id",
+            "title": "$.name",
+            "poster": "$.pic"
+          }
+        },
+        "pageCount": 1
+      }
+    },
+    "detail": {
+      "url": "/info/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "css:h1@text",
+            "poster": "css:.module-info-poster img@attr:data-original"
+          }
+        },
+        "intro": "re:(?:剧情简介|简介)[：:]\\s*(?:<[^>]+>)*([^<]{10,600})",
+        "lines": {
+          "list": "css:.module-list",
+          "fields": {
+            "name": "Animoe",
+            "episodes": {
+              "list": "css:.module-play-list-content a",
+              "fields": {
+                "name": "text",
+                "id": "attr:href"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "{episodeId}",
+      "headers": {
+        "Referer": "https://animoe.org/"
+      },
+      "extract": {
+        "url": [
+          "playerAaaa",
+          "re:(https?://[^\\\"'\\\\ ]+\\.m3u8[^\\\"'\\\\ ]*) | split(*,0)"
+        ],
+        "format": "hls-enc",
+        "headers": {
+          "Referer": "https://animoe.org/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

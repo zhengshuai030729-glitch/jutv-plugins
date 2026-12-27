@@ -1,0 +1,810 @@
+{
+  "manifest": {
+    "id": "in.nnyy.nunu",
+    "name": "努努影院",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "努努影院 nnyy.in 声明式 JSON 版：电影/电视剧/综艺/动漫一级+类型二级、地区/年份/排序筛选、首页板块、搜索、详情选集，多线路直链自动探活选线",
+    "minAppVersion": "1.2.9",
+    "permissions": {
+      "domains": [
+        "nnyy.in",
+        "*.nnyy.in",
+        "*.fengbao15.com",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.ffzy-play2.com",
+        "*.ffzy-play10.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.qqqrst.com",
+        "*.lz-cdn3.com",
+        "*.cdnlz2.com",
+        "*.lfthirtytwo.com",
+        "*.ijycnd.com",
+        "*.ppqrrs.com",
+        "*.modujx11.com",
+        "bfikuncdn.com",
+        "*.bfikuncdn.com",
+        "*.baofeng9.com",
+        "*.rstu6.com",
+        "*.wgslsw.com",
+        "*.suonizy-youku.com"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://nnyy.in"
+      }
+    ]
+  },
+  "baseUrl": "https://nnyy.in",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://nnyy.in/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "dianying/?",
+            "name": "电影",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "美国",
+                  "value": "us"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "英国",
+                  "value": "gb"
+                },
+                {
+                  "name": "法国",
+                  "value": "fr"
+                },
+                {
+                  "name": "德国",
+                  "value": "de"
+                },
+                {
+                  "name": "意大利",
+                  "value": "it"
+                },
+                {
+                  "name": "西班牙",
+                  "value": "es"
+                },
+                {
+                  "name": "印度",
+                  "value": "in"
+                },
+                {
+                  "name": "泰国",
+                  "value": "th"
+                },
+                {
+                  "name": "俄罗斯",
+                  "value": "ru"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                {
+                  "name": "2010以前",
+                  "value": "lt__2010"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "按人气排序",
+                  "value": "click"
+                },
+                {
+                  "name": "按评分排序",
+                  "value": "rating"
+                }
+              ]
+            },
+            "children": [
+              {
+                "id": "dianying/?genre=ju-qing",
+                "name": "剧情"
+              },
+              {
+                "id": "dianying/?genre=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "dianying/?genre=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "dianying/?genre=dong-zuo",
+                "name": "动作"
+              },
+              {
+                "id": "dianying/?genre=jing-song",
+                "name": "惊悚"
+              },
+              {
+                "id": "dianying/?genre=fan-zui",
+                "name": "犯罪"
+              },
+              {
+                "id": "dianying/?genre=xuan-yi",
+                "name": "悬疑"
+              },
+              {
+                "id": "dianying/?genre=kong-bu",
+                "name": "恐怖"
+              },
+              {
+                "id": "dianying/?genre=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "dianying/?genre=qi-huan",
+                "name": "奇幻"
+              },
+              {
+                "id": "dianying/?genre=chuan-ji",
+                "name": "传记"
+              },
+              {
+                "id": "dianying/?genre=zhan-zheng",
+                "name": "战争"
+              },
+              {
+                "id": "dianying/?genre=jia-ting",
+                "name": "家庭"
+              },
+              {
+                "id": "dianying/?genre=mao-xian",
+                "name": "冒险"
+              },
+              {
+                "id": "dianying/?genre=ren-xing",
+                "name": "人性"
+              },
+              {
+                "id": "dianying/?genre=qing-chun",
+                "name": "青春"
+              },
+              {
+                "id": "dianying/?genre=li-shi",
+                "name": "历史"
+              },
+              {
+                "id": "dianying/?genre=wen-yi",
+                "name": "文艺"
+              },
+              {
+                "id": "dianying/?genre=wen-qing",
+                "name": "温情"
+              },
+              {
+                "id": "dianying/?genre=gao-xiao",
+                "name": "搞笑"
+              }
+            ]
+          },
+          {
+            "id": "dianshiju/?",
+            "name": "电视剧",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "美国",
+                  "value": "us"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "英国",
+                  "value": "gb"
+                },
+                {
+                  "name": "法国",
+                  "value": "fr"
+                },
+                {
+                  "name": "德国",
+                  "value": "de"
+                },
+                {
+                  "name": "意大利",
+                  "value": "it"
+                },
+                {
+                  "name": "西班牙",
+                  "value": "es"
+                },
+                {
+                  "name": "印度",
+                  "value": "in"
+                },
+                {
+                  "name": "泰国",
+                  "value": "th"
+                },
+                {
+                  "name": "俄罗斯",
+                  "value": "ru"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                {
+                  "name": "2010以前",
+                  "value": "lt__2010"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "按人气排序",
+                  "value": "click"
+                },
+                {
+                  "name": "按评分排序",
+                  "value": "rating"
+                }
+              ]
+            },
+            "children": [
+              {
+                "id": "dianshiju/?genre=ju-qing",
+                "name": "剧情"
+              },
+              {
+                "id": "dianshiju/?genre=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "dianshiju/?genre=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "dianshiju/?genre=xuan-yi",
+                "name": "悬疑"
+              },
+              {
+                "id": "dianshiju/?genre=fan-zui",
+                "name": "犯罪"
+              },
+              {
+                "id": "dianshiju/?genre=gu-zhuang",
+                "name": "古装"
+              },
+              {
+                "id": "dianshiju/?genre=qi-huan",
+                "name": "奇幻"
+              },
+              {
+                "id": "dianshiju/?genre=jing-song",
+                "name": "惊悚"
+              },
+              {
+                "id": "dianshiju/?genre=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "dianshiju/?genre=jia-ting",
+                "name": "家庭"
+              },
+              {
+                "id": "dianshiju/?genre=dong-zuo",
+                "name": "动作"
+              },
+              {
+                "id": "dianshiju/?genre=li-shi",
+                "name": "历史"
+              },
+              {
+                "id": "dianshiju/?genre=qing-chun",
+                "name": "青春"
+              },
+              {
+                "id": "dianshiju/?genre=gao-xiao",
+                "name": "搞笑"
+              },
+              {
+                "id": "dianshiju/?genre=tui-li",
+                "name": "推理"
+              },
+              {
+                "id": "dianshiju/?genre=zhan-zheng",
+                "name": "战争"
+              },
+              {
+                "id": "dianshiju/?genre=ren-xing",
+                "name": "人性"
+              },
+              {
+                "id": "dianshiju/?genre=nv-xing",
+                "name": "女性"
+              },
+              {
+                "id": "dianshiju/?genre=tong-xing",
+                "name": "同性"
+              },
+              {
+                "id": "dianshiju/?genre=wu-xia",
+                "name": "武侠"
+              }
+            ]
+          },
+          {
+            "id": "zongyi/?",
+            "name": "综艺",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "美国",
+                  "value": "us"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "英国",
+                  "value": "gb"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                {
+                  "name": "2010以前",
+                  "value": "lt__2010"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "按人气排序",
+                  "value": "click"
+                },
+                {
+                  "name": "按评分排序",
+                  "value": "rating"
+                }
+              ]
+            },
+            "children": [
+              {
+                "id": "zongyi/?genre=zhen-ren-xiu",
+                "name": "真人秀"
+              },
+              {
+                "id": "zongyi/?genre=tuo-kou-xiu",
+                "name": "脱口秀"
+              },
+              {
+                "id": "zongyi/?genre=yin-le",
+                "name": "音乐"
+              },
+              {
+                "id": "zongyi/?genre=gao-xiao",
+                "name": "搞笑"
+              },
+              {
+                "id": "zongyi/?genre=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "zongyi/?genre=mei-shi",
+                "name": "美食"
+              },
+              {
+                "id": "zongyi/?genre=wen-qing",
+                "name": "温情"
+              },
+              {
+                "id": "zongyi/?genre=wen-hua",
+                "name": "文化"
+              },
+              {
+                "id": "zongyi/?genre=ge-wu",
+                "name": "歌舞"
+              },
+              {
+                "id": "zongyi/?genre=qing-chun",
+                "name": "青春"
+              },
+              {
+                "id": "zongyi/?genre=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "zongyi/?genre=jia-ting",
+                "name": "家庭"
+              },
+              {
+                "id": "zongyi/?genre=xuan-xiu",
+                "name": "选秀"
+              }
+            ]
+          },
+          {
+            "id": "dongman/?",
+            "name": "动漫",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "美国",
+                  "value": "us"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "英国",
+                  "value": "gb"
+                },
+                {
+                  "name": "法国",
+                  "value": "fr"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010",
+                {
+                  "name": "2010以前",
+                  "value": "lt__2010"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "按人气排序",
+                  "value": "click"
+                },
+                {
+                  "name": "按评分排序",
+                  "value": "rating"
+                }
+              ]
+            },
+            "children": [
+              {
+                "id": "dongman/?genre=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "dongman/?genre=qi-huan",
+                "name": "奇幻"
+              },
+              {
+                "id": "dongman/?genre=mao-xian",
+                "name": "冒险"
+              },
+              {
+                "id": "dongman/?genre=ju-qing",
+                "name": "剧情"
+              },
+              {
+                "id": "dongman/?genre=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "dongman/?genre=dong-zuo",
+                "name": "动作"
+              },
+              {
+                "id": "dongman/?genre=gao-xiao",
+                "name": "搞笑"
+              },
+              {
+                "id": "dongman/?genre=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "dongman/?genre=jia-ting",
+                "name": "家庭"
+              },
+              {
+                "id": "dongman/?genre=er-tong",
+                "name": "儿童"
+              },
+              {
+                "id": "dongman/?genre=duan-pian",
+                "name": "短片"
+              },
+              {
+                "id": "dongman/?genre=wen-qing",
+                "name": "温情"
+              },
+              {
+                "id": "dongman/?genre=xuan-yi",
+                "name": "悬疑"
+              },
+              {
+                "id": "dongman/?genre=qing-chun",
+                "name": "青春"
+              },
+              {
+                "id": "dongman/?genre=re-xue",
+                "name": "热血"
+              },
+              {
+                "id": "dongman/?genre=cheng-zhang",
+                "name": "成长"
+              },
+              {
+                "id": "dongman/?genre=tong-nian",
+                "name": "童年"
+              },
+              {
+                "id": "dongman/?genre=zhi-yu",
+                "name": "治愈"
+              },
+              {
+                "id": "dongman/?genre=jing-dian",
+                "name": "经典"
+              },
+              {
+                "id": "dongman/?genre=fan-zui",
+                "name": "犯罪"
+              }
+            ]
+          }
+        ],
+        "items": {
+          "list": "css:.lists-content li",
+          "fields": {
+            "id": "re:/([a-z]+/\\d+)\\.html",
+            "title": "css:img@attr:alt | trim || css:h2 a@text | trim",
+            "poster": "css:img@attr:data-src | absUrl || re:/[a-z]+/(\\d+)\\.html | prefix(/nnimg2/) | suffix(.jpg) | absUrl",
+            "remarks": "css:.note span@text | trim || re:<span>(\\d+)</span> | prefix(第) | suffix(名)",
+            "year": "css:.countrie span:first-child@text",
+            "area": "css:.countrie span:last-child@text",
+            "score": "css:.rate@text"
+          },
+          "limit": 60,
+          "dedupeBy": "id"
+        },
+        "sections": {
+          "heading": "css:h3",
+          "items": {
+            "list": "css:.lists-content li",
+            "fields": {
+              "id": "re:/([a-z]+/\\d+)\\.html",
+              "title": "css:img@attr:alt | trim || css:h2 a@text | trim",
+              "poster": "css:img@attr:data-src | absUrl || re:/[a-z]+/(\\d+)\\.html | prefix(/nnimg2/) | suffix(.jpg) | absUrl",
+              "remarks": "css:.note span@text | trim || re:<span>(\\d+)</span> | prefix(第) | suffix(名)",
+              "year": "css:.countrie span:first-child@text",
+              "area": "css:.countrie span:last-child@text",
+              "score": "css:.rate@text"
+            },
+            "limit": 24,
+            "dedupeBy": "id"
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/{catId}&page={page}[&country={地区}][&year={年份}][&ob={排序}]",
+      "extract": {
+        "items": {
+          "list": "css:.lists-content li",
+          "fields": {
+            "id": "re:/([a-z]+/\\d+)\\.html",
+            "title": "css:img@attr:alt | trim || css:h2 a@text | trim",
+            "poster": "css:img@attr:data-src | absUrl || re:/[a-z]+/(\\d+)\\.html | prefix(/nnimg2/) | suffix(.jpg) | absUrl",
+            "remarks": "css:.note span@text | trim || re:<span>(\\d+)</span> | prefix(第) | suffix(名)",
+            "year": "css:.countrie span:first-child@text",
+            "area": "css:.countrie span:last-child@text",
+            "score": "css:.rate@text"
+          }
+        }
+      }
+    },
+    "search": {
+      "url": "/so?q={keyword}&page={page}",
+      "extract": {
+        "items": {
+          "list": "css:.lists-content li",
+          "fields": {
+            "id": "re:/([a-z]+/\\d+)\\.html",
+            "title": "css:img@attr:alt | trim || css:h2 a@text | trim",
+            "poster": "css:img@attr:data-src | absUrl || re:/[a-z]+/(\\d+)\\.html | prefix(/nnimg2/) | suffix(.jpg) | absUrl",
+            "remarks": "css:.note span@text | trim || re:<span>(\\d+)</span> | prefix(第) | suffix(名)",
+            "year": "css:.countrie span:first-child@text",
+            "area": "css:.countrie span:last-child@text",
+            "score": "css:.rate@text"
+          }
+        }
+      }
+    },
+    "detail": {
+      "url": "/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "re:《([^》]+)》 | trim",
+            "poster": "/nnimg/{id|split(/,-1)}.jpg | absUrl"
+          }
+        },
+        "director": "re:导演：\\s*<span>([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "actors": "re:主演：\\s*<span>([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "intro": "re:剧情简介：\\s*<span>([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "lines": {
+          "list": "css:body",
+          "fields": {
+            "name": "努努影院",
+            "episodes": {
+              "list": "css:li.play-btn[ep_slug]",
+              "dedupeBy": "id",
+              "reverseIfFirstMatches": "第\\d+集",
+              "fields": {
+                "name": "css:a@text | trim",
+                "id": "attr:ep_slug | prefix({id}|)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "/_gp/{episodeId|split(|,0)|split(/,-1)}/{episodeId|split(|,1)}",
+      "headers": {
+        "X-Requested-With": "XMLHttpRequest"
+      },
+      "extract": {
+        "url": "$.video_plays[*].play_data",
+        "probe": true,
+        "format": "hls",
+        "headers": {
+          "Referer": "https://nnyy.in/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

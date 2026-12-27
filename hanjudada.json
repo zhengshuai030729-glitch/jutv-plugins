@@ -1,0 +1,278 @@
+{
+  "manifest": {
+    "id": "com.hanjudada.hanju",
+    "name": "韩剧达达",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "韩剧达达 hanjudada.com 声明式 JSON 版：韩剧一级+年份二级、首页年份板块、详情多线路选集、播放页 player_aaaa 直链；搜索走站内 suggest 接口（搜索页被 Cloudflare 验证拦截，与请求头无关）",
+    "minAppVersion": "1.2.9",
+    "permissions": {
+      "domains": [
+        "hanjudada.com",
+        "*.hanjudada.com",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.fengbao15.com",
+        "*.yzzy33-play.vip",
+        "*.yzzy37-play.vip",
+        "*.fengbao14.com",
+        "*.fengbao15.com",
+        "*.phimgood.com",
+        "*.lfthirtytwo.com",
+        "*.bfp261112.com",
+        "*.bfp261211.com",
+        "*.ry-pic.com",
+        "*.9881099.xyz"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://hanjudada.com"
+      }
+    ],
+    "mirrors": [
+      "https://www.hanjudada.com"
+    ]
+  },
+  "baseUrl": "https://hanjudada.com",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://hanjudada.com/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "122",
+            "name": "韩剧",
+            "children": [
+              {
+                "id": "122",
+                "name": "2026年韩剧"
+              },
+              {
+                "id": "121",
+                "name": "2025年韩剧"
+              },
+              {
+                "id": "120",
+                "name": "2024年韩剧"
+              },
+              {
+                "id": "119",
+                "name": "2023年韩剧"
+              },
+              {
+                "id": "118",
+                "name": "2022年韩剧"
+              },
+              {
+                "id": "117",
+                "name": "2021年韩剧"
+              },
+              {
+                "id": "116",
+                "name": "2020年韩剧"
+              },
+              {
+                "id": "96",
+                "name": "2019年韩剧"
+              },
+              {
+                "id": "97",
+                "name": "2018年韩剧"
+              },
+              {
+                "id": "98",
+                "name": "2017年韩剧"
+              },
+              {
+                "id": "99",
+                "name": "2016年韩剧"
+              },
+              {
+                "id": "100",
+                "name": "2015年韩剧"
+              },
+              {
+                "id": "101",
+                "name": "2014年韩剧"
+              },
+              {
+                "id": "102",
+                "name": "2013年韩剧"
+              },
+              {
+                "id": "103",
+                "name": "2012年韩剧"
+              },
+              {
+                "id": "104",
+                "name": "2011年韩剧"
+              },
+              {
+                "id": "105",
+                "name": "2010年韩剧"
+              },
+              {
+                "id": "106",
+                "name": "2009年韩剧"
+              },
+              {
+                "id": "107",
+                "name": "2008年韩剧"
+              },
+              {
+                "id": "108",
+                "name": "2007年韩剧"
+              },
+              {
+                "id": "109",
+                "name": "2006年韩剧"
+              },
+              {
+                "id": "110",
+                "name": "2005年韩剧"
+              },
+              {
+                "id": "111",
+                "name": "2004年韩剧"
+              },
+              {
+                "id": "112",
+                "name": "2003年韩剧"
+              },
+              {
+                "id": "113",
+                "name": "2002年韩剧"
+              },
+              {
+                "id": "114",
+                "name": "2001年韩剧"
+              },
+              {
+                "id": "115",
+                "name": "2000年韩剧及以前"
+              }
+            ]
+          }
+        ],
+        "items": {
+          "list": "css:ul.img-list li",
+          "fields": {
+            "id": "css:a@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:a@attr:title",
+            "poster": "css:img@attr:src",
+            "remarks": "css:i@text"
+          },
+          "limit": 60,
+          "dedupeBy": "id"
+        },
+        "sections": {
+          "list": "css:div.box",
+          "fields": {
+            "name": "css:.title h2@text",
+            "items": {
+              "list": "css:ul.img-list li",
+              "fields": {
+                "id": "css:a@attr:href | split(/,-1) | split(.,0)",
+                "title": "css:a@attr:title",
+                "poster": "css:img@attr:src",
+                "remarks": "css:i@text"
+              },
+              "limit": 24
+            }
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/vodtype/{catId}.html",
+      "extract": {
+        "items": {
+          "list": "css:ul.img-list li",
+          "fields": {
+            "id": "css:a@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:a@attr:title",
+            "poster": "css:img@attr:src",
+            "remarks": "css:i@text"
+          },
+          "pageSlice": 60
+        }
+      }
+    },
+    "search": {
+      "url": "/index.php/ajax/suggest?mid=1&wd={keyword}&limit=100",
+      "headers": {
+        "X-Requested-With": "XMLHttpRequest"
+      },
+      "extract": {
+        "items": {
+          "list": "$.list[*]",
+          "fields": {
+            "id": "$.id",
+            "title": "$.name",
+            "poster": "$.pic"
+          }
+        },
+        "pageCount": 1
+      }
+    },
+    "detail": {
+      "url": "/hanju/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "re:<title>《([^》]+)》",
+            "poster": "css:.detail-pic img@attr:src"
+          }
+        },
+        "intro": "re:(?:剧情简介|简介)[：:]\\s*(?:<[^>]+>)*([^<]{10,600})",
+        "lines": {
+          "list": "css:.ui-box[id^=\"playlist\"]:has(.video_list)",
+          "fields": {
+            "name": "韩剧达达",
+            "episodes": {
+              "list": "css:.video_list a",
+              "fields": {
+                "name": "text",
+                "id": "attr:href"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "{episodeId}",
+      "headers": {
+        "Referer": "https://hanjudada.com/"
+      },
+      "extract": {
+        "url": [
+          "playerAaaa",
+          "re:(https?://[^\\\"'\\\\ ]+\\.m3u8[^\\\"'\\\\ ]*) | split(*,0)"
+        ],
+        "format": "hls",
+        "headers": {
+          "Referer": "https://hanjudada.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

@@ -2,12 +2,14 @@
 {
   "id": "xyz.weishitv.wei",
   "name": "威视TV",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "apiVersion": 1,
   "type": "js",
   "author": "JuTV",
   "description": "威视TV weishitv.xyz 公开页面插件（MacCMS 前端）：一级+类型二级分类、地区/年份/语言/排序筛选、详情选集、首页真实板块（精选推荐/高分榜单/新增节目/热门排行），播放页 m3u8 直链；搜索走站内 suggest 接口",
-  "minAppVersion": "1.2.0",
+  "minAppVersion": "1.2.9",
+  "baseUrl": "https://weishitv.xyz",
+  "mirrors": ["https://www.weishitv.xyz"],
   "permissions": {
     "domains": [
       "weishitv.xyz",

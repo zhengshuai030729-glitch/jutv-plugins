@@ -2,12 +2,12 @@
 {
   "id": "org.animoe.anime",
   "name": "Animoe动漫",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "apiVersion": 1,
   "type": "js",
   "author": "JuTV",
-  "description": "Animoe动漫 animoe.org 公开页面插件：连载/完结/剧场版一级+类型二级分类、年份/排序筛选、详情选集、首页真实板块（连载中/已完结/剧场版）；搜索走站内 suggest 接口，播放为站点加密 m3u8",
-  "minAppVersion": "1.2.0",
+  "description": "Animoe动漫 animoe.org 公开页面插件：连载/完结/剧场版一级+类型二级分类、年份/排序筛选、详情选集、首页真实板块（连载中/已完结/剧场版）；搜索走站内 suggest 接口，播放为站点 enc! 加密 m3u8（聚视TV v1.3.2+ 客户端解密，format=hls-enc）",
+  "minAppVersion": "1.3.2",
   "permissions": {
     "domains": [
       "animoe.org",
@@ -25,7 +25,8 @@
       "*.lfthirtytwo.com",
       "lain.bgm.tv",
       "*.themoviedb.org",
-      "github.elemecdn.com"
+      "github.elemecdn.com",
+      "*.music.126.net"
     ],
     "cookie": true,
     "storage": false
@@ -271,7 +272,7 @@ function detail(vodId){
 function play(episodeId){
   var id=String(episodeId);
   if(/^https?:\/\//.test(id)&&/\.(m3u8|mp4)/.test(id))
-    return {url:id,format:/\.mp4/.test(id)?"mp4":"hls",headers:{"Referer":BASE+"/","User-Agent":UA}};
+    return {url:id,format:/\.mp4/.test(id)?"mp4":"hls-enc",headers:{"Referer":BASE+"/","User-Agent":UA}};
   var body=get(id,BASE+"/");
   var url="";
   var pm=body.match(/player_aaaa\s*=\s*(\{[\s\S]*?\})\s*</) || body.match(/player_aaaa\s*=\s*(\{[^;]*\});/);
@@ -294,7 +295,7 @@ function play(episodeId){
     var sm=(seg[1]||"").match(/^[^^]*\^([^^]+)\^(https?:\/\/\S+)$/);
     if(sm) subtitles.push({name:sm[1],url:sm[2]});
   }
-  var out={url:url,format:/\.mp4/.test(url)?"mp4":"hls",headers:{"Referer":BASE+"/","User-Agent":UA}};
+  var out={url:url,format:/\.mp4/.test(url)?"mp4":"hls-enc",headers:{"Referer":BASE+"/","User-Agent":UA}};
   if(subtitles.length) out.subtitles=subtitles;
   return out;
 }

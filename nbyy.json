@@ -1,0 +1,566 @@
+{
+  "manifest": {
+    "id": "cc.nbyy.mud",
+    "name": "泥巴影院",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "泥巴影院 nbyy.cc 声明式 JSON 版：电影/电视剧/综艺/动漫一级+类型二级、地区/年份筛选、首页板块、搜索、详情选集，多线路直链自动探活选线",
+    "minAppVersion": "1.2.9",
+    "permissions": {
+      "domains": [
+        "nbyy.cc",
+        "*.nbyy.cc",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.ffzy-play2.com",
+        "*.ffzy-play10.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.fengbao15.com",
+        "*.qqqrst.com",
+        "*.lz-cdn3.com",
+        "*.cdnlz2.com",
+        "*.lfthirtytwo.com",
+        "*.ijycnd.com",
+        "*.ppqrrs.com",
+        "*.modujx11.com",
+        "bfikuncdn.com",
+        "*.bfikuncdn.com",
+        "*.baofeng9.com",
+        "*.rstu6.com",
+        "*.wgslsw.com",
+        "*.suonizy-youku.com"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://www.nbyy.cc"
+      }
+    ]
+  },
+  "baseUrl": "https://www.nbyy.cc",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://www.nbyy.cc/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "movie",
+            "name": "电影",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "欧美",
+                  "value": "west"
+                },
+                {
+                  "name": "泰国",
+                  "value": "th"
+                },
+                {
+                  "name": "新马",
+                  "value": "sg-my-th"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ]
+            },
+            "children": [
+              {
+                "id": "movie&showtype=mao-xian",
+                "name": "冒险"
+              },
+              {
+                "id": "movie&showtype=ju-qing",
+                "name": "剧情"
+              },
+              {
+                "id": "movie&showtype=dong-zuo",
+                "name": "动作"
+              },
+              {
+                "id": "movie&showtype=dong-hua",
+                "name": "动画电影"
+              },
+              {
+                "id": "movie&showtype=tong-xing",
+                "name": "同性"
+              },
+              {
+                "id": "movie&showtype=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "movie&showtype=qi-huan",
+                "name": "奇幻"
+              },
+              {
+                "id": "movie&showtype=kong-bu",
+                "name": "恐怖"
+              },
+              {
+                "id": "movie&showtype=xuan-yi",
+                "name": "悬疑"
+              },
+              {
+                "id": "movie&showtype=jing-xiong",
+                "name": "惊悚"
+              },
+              {
+                "id": "movie&showtype=zhan-zheng",
+                "name": "战争"
+              },
+              {
+                "id": "movie&showtype=ge-wu",
+                "name": "歌舞"
+              },
+              {
+                "id": "movie&showtype=zhan-nan",
+                "name": "灾难"
+              },
+              {
+                "id": "movie&showtype=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "movie&showtype=fan-zui",
+                "name": "犯罪"
+              },
+              {
+                "id": "movie&showtype=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "movie&showtype=jing-dian",
+                "name": "经典"
+              }
+            ]
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "香港",
+                  "value": "hk"
+                },
+                {
+                  "name": "台湾",
+                  "value": "tw"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "欧美",
+                  "value": "west"
+                },
+                {
+                  "name": "新马泰",
+                  "value": "sg-my-th"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ]
+            },
+            "children": [
+              {
+                "id": "tv&showtype=ju-qing",
+                "name": "剧情"
+              },
+              {
+                "id": "tv&showtype=dong-zuo",
+                "name": "动作"
+              },
+              {
+                "id": "tv&showtype=li-shi",
+                "name": "历史"
+              },
+              {
+                "id": "tv&showtype=mao-xian",
+                "name": "历险"
+              },
+              {
+                "id": "tv&showtype=gu-zhuang",
+                "name": "古装"
+              },
+              {
+                "id": "tv&showtype=tong-xing",
+                "name": "同性"
+              },
+              {
+                "id": "tv&showtype=xi-ju",
+                "name": "喜剧"
+              },
+              {
+                "id": "tv&showtype=qi-huan",
+                "name": "奇幻"
+              },
+              {
+                "id": "tv&showtype=jia-ting",
+                "name": "家庭"
+              },
+              {
+                "id": "tv&showtype=xuan-yi",
+                "name": "悬疑"
+              },
+              {
+                "id": "tv&showtype=jing-song",
+                "name": "惊悚"
+              },
+              {
+                "id": "tv&showtype=zhan-zheng",
+                "name": "战争"
+              },
+              {
+                "id": "tv&showtype=wu-xia",
+                "name": "武侠"
+              },
+              {
+                "id": "tv&showtype=ai-qing",
+                "name": "爱情"
+              },
+              {
+                "id": "tv&showtype=xuan-huan",
+                "name": "玄幻"
+              },
+              {
+                "id": "tv&showtype=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "tv&showtype=chuan-yue",
+                "name": "穿越"
+              },
+              {
+                "id": "tv&showtype=zui-an",
+                "name": "罪案"
+              },
+              {
+                "id": "tv&showtype=jing-fei",
+                "name": "警匪"
+              },
+              {
+                "id": "tv&showtype=die-zhan",
+                "name": "谍战"
+              },
+              {
+                "id": "tv&showtype=qing-chun",
+                "name": "青春"
+              }
+            ]
+          },
+          {
+            "id": "show",
+            "name": "综艺",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "韩国",
+                  "value": "kr"
+                },
+                {
+                  "name": "欧美",
+                  "value": "west"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ]
+            },
+            "children": [
+              {
+                "id": "show&showtype=gao-xiao",
+                "name": "搞笑"
+              },
+              {
+                "id": "show&showtype=zhen-ren-xiu",
+                "name": "真人秀"
+              },
+              {
+                "id": "show&showtype=tuo-kou-xiu",
+                "name": "脱口秀"
+              }
+            ]
+          },
+          {
+            "id": "anime",
+            "name": "动漫",
+            "filters": {
+              "地区": [
+                {
+                  "name": "大陆",
+                  "value": "cn"
+                },
+                {
+                  "name": "日本",
+                  "value": "jp"
+                },
+                {
+                  "name": "欧美",
+                  "value": "west"
+                }
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                "2019",
+                "2018",
+                "2017",
+                "2016",
+                "2015",
+                "2014",
+                "2013",
+                "2012",
+                "2011",
+                "2010"
+              ]
+            },
+            "children": [
+              {
+                "id": "anime&showtype=mao-xian",
+                "name": "冒险"
+              },
+              {
+                "id": "anime&showtype=movie",
+                "name": "动画电影"
+              },
+              {
+                "id": "anime&showtype=tui-li",
+                "name": "推理"
+              },
+              {
+                "id": "anime&showtype=xiao-yuan",
+                "name": "校园"
+              },
+              {
+                "id": "anime&showtype=zhi-yu",
+                "name": "治愈"
+              },
+              {
+                "id": "anime&showtype=pao-mian",
+                "name": "泡面"
+              },
+              {
+                "id": "anime&showtype=re-xue",
+                "name": "热血"
+              },
+              {
+                "id": "anime&showtype=ke-huan",
+                "name": "科幻"
+              },
+              {
+                "id": "anime&showtype=mo-huan",
+                "name": "魔幻"
+              }
+            ]
+          }
+        ],
+        "items": {
+          "list": "css:li.qy-mod-li",
+          "fields": {
+            "id": "css:a.qy-mod-link@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:img@attr:alt | trim || css:.title-wrap .link-txt@text | trim",
+            "poster": "css:img@attr:src | absUrl || re:background-image:\\s*url\\(([^)]+)\\) | absUrl",
+            "score": "css:.label-score@text",
+            "remarks": "css:.qy-mod-label@text | trim"
+          },
+          "limit": 60,
+          "dedupeBy": "id"
+        },
+        "sections": {
+          "heading": "css:h2.qy-mod-title .qy-mod-text",
+          "items": {
+            "list": "css:li.qy-mod-li",
+            "fields": {
+              "id": "css:a.qy-mod-link@attr:href | split(/,-1) | split(.,0)",
+              "title": "css:img@attr:alt | trim || css:.title-wrap .link-txt@text | trim",
+              "poster": "css:img@attr:src | absUrl || re:background-image:\\s*url\\(([^)]+)\\) | absUrl",
+              "score": "css:.label-score@text",
+              "remarks": "css:.qy-mod-label@text | trim"
+            },
+            "limit": 24,
+            "dedupeBy": "id"
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/filter.html?channel={catId}[&region={地区}][&year={年份}]&page={page}",
+      "extract": {
+        "items": {
+          "list": "css:li.qy-mod-li",
+          "fields": {
+            "id": "css:a.qy-mod-link@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:img@attr:alt | trim || css:.title-wrap .link-txt@text | trim",
+            "poster": "css:img@attr:src | absUrl || re:background-image:\\s*url\\(([^)]+)\\) | absUrl",
+            "score": "css:.label-score@text",
+            "remarks": "css:.qy-mod-label@text | trim"
+          }
+        }
+      }
+    },
+    "search": {
+      "url": "/search.html?keyword={keyword}&page={page}",
+      "extract": {
+        "items": {
+          "list": "css:li.qy-mod-li",
+          "fields": {
+            "id": "css:a.qy-mod-link@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:img@attr:alt | trim || css:.title-wrap .link-txt@text | trim",
+            "poster": "css:img@attr:src | absUrl || re:background-image:\\s*url\\(([^)]+)\\) | absUrl",
+            "score": "css:.label-score@text",
+            "remarks": "css:.qy-mod-label@text | trim"
+          }
+        }
+      }
+    },
+    "detail": {
+      "url": "/detail/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "re:<title>([^<]*?)\\s*-\\s*泥巴影院 | trim",
+            "poster": "/imgs1/{id}.jpg | absUrl"
+          }
+        },
+        "director": "re:导演:\\s*</em>[\\s\\S]*?content-paragraph\">([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "actors": "re:主演:\\s*</em>[\\s\\S]*?content-paragraph\">([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "intro": "re:简介:\\s*</em>[\\s\\S]*?content-paragraph\">([\\s\\S]*?)</span> | replaceRe(<[^>]+>,) | trim",
+        "lines": {
+          "list": "css:body",
+          "fields": {
+            "name": "泥巴影院",
+            "episodes": {
+              "list": "css:#play_list_0 li[slug]",
+              "dedupeBy": "id",
+              "reverseIfFirstMatches": "第\\d+集",
+              "fields": {
+                "name": "css:a@text | trim",
+                "id": "attr:slug | prefix({id}|)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "/d0vod/{episodeId|replace(|,-)}",
+      "headers": {
+        "X-Requested-With": "XMLHttpRequest"
+      },
+      "extract": {
+        "url": "$.aps[*].pd",
+        "probe": true,
+        "format": "hls",
+        "headers": {
+          "Referer": "https://www.nbyy.cc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

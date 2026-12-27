@@ -1,0 +1,516 @@
+{
+  "manifest": {
+    "id": "xyz.weishitv.wei",
+    "name": "威视TV",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "威视TV weishitv.xyz 声明式 JSON 版：一级+类型二级分类、地区/排序筛选、首页板块、详情选集、播放页 player_aaaa 直链；搜索走站内 suggest 接口（搜索页被站点验证拦截，与请求头无关）",
+    "minAppVersion": "1.2.9",
+    "permissions": {
+      "domains": [
+        "weishitv.xyz",
+        "*.weishitv.xyz",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.fengbao15.com",
+        "*.yzzy33-play.vip",
+        "*.yzzy37-play.vip",
+        "*.fengbao14.com",
+        "*.fengbao15.com",
+        "*.phimgood.com",
+        "*.lfthirtytwo.com",
+        "*.sbjxc.com",
+        "*.vvvip-plays33.cc",
+        "*.cdn1.vip",
+        "*.mtzy2.com",
+        "*.imgzy360.com",
+        "*.yzzyimg.online",
+        "*.dytt-tupian.com"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://weishitv.xyz"
+      }
+    ],
+    "mirrors": [
+      "https://www.weishitv.xyz"
+    ]
+  },
+  "baseUrl": "https://weishitv.xyz",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://weishitv.xyz/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "children": [
+              {
+                "id": "1/class/喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "1/class/爱情",
+                "name": "爱情"
+              },
+              {
+                "id": "1/class/恐怖",
+                "name": "恐怖"
+              },
+              {
+                "id": "1/class/动作",
+                "name": "动作"
+              },
+              {
+                "id": "1/class/科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "1/class/剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "1/class/战争",
+                "name": "战争"
+              },
+              {
+                "id": "1/class/同性",
+                "name": "同性"
+              },
+              {
+                "id": "1/class/警匪",
+                "name": "警匪"
+              },
+              {
+                "id": "1/class/犯罪",
+                "name": "犯罪"
+              },
+              {
+                "id": "1/class/动画",
+                "name": "动画"
+              },
+              {
+                "id": "1/class/奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "1/class/武侠",
+                "name": "武侠"
+              },
+              {
+                "id": "1/class/冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "1/class/枪战",
+                "name": "枪战"
+              },
+              {
+                "id": "1/class/悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "1/class/惊悚",
+                "name": "惊悚"
+              },
+              {
+                "id": "1/class/经典",
+                "name": "经典"
+              },
+              {
+                "id": "1/class/青春",
+                "name": "青春"
+              },
+              {
+                "id": "1/class/文艺",
+                "name": "文艺"
+              },
+              {
+                "id": "1/class/微电影",
+                "name": "微电影"
+              },
+              {
+                "id": "1/class/古装",
+                "name": "古装"
+              },
+              {
+                "id": "1/class/历史",
+                "name": "历史"
+              },
+              {
+                "id": "1/class/运动",
+                "name": "运动"
+              },
+              {
+                "id": "1/class/农村",
+                "name": "农村"
+              },
+              {
+                "id": "1/class/儿童",
+                "name": "儿童"
+              },
+              {
+                "id": "1/class/网络电影",
+                "name": "网络电影"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "大陆",
+                "香港",
+                "台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "其他"
+              ],
+              "排序": [
+                {
+                  "name": "按最新",
+                  "value": "time"
+                },
+                {
+                  "name": "按最热",
+                  "value": "hits"
+                },
+                {
+                  "name": "按评分",
+                  "value": "score"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "children": [
+              {
+                "id": "2/class/古装",
+                "name": "古装"
+              },
+              {
+                "id": "2/class/战争",
+                "name": "战争"
+              },
+              {
+                "id": "2/class/青春偶像",
+                "name": "青春偶像"
+              },
+              {
+                "id": "2/class/喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "2/class/家庭",
+                "name": "家庭"
+              },
+              {
+                "id": "2/class/同性",
+                "name": "同性"
+              },
+              {
+                "id": "2/class/犯罪",
+                "name": "犯罪"
+              },
+              {
+                "id": "2/class/动作",
+                "name": "动作"
+              },
+              {
+                "id": "2/class/奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "2/class/剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "2/class/历史",
+                "name": "历史"
+              },
+              {
+                "id": "2/class/经典",
+                "name": "经典"
+              },
+              {
+                "id": "2/class/乡村",
+                "name": "乡村"
+              },
+              {
+                "id": "2/class/情景",
+                "name": "情景"
+              },
+              {
+                "id": "2/class/商战",
+                "name": "商战"
+              },
+              {
+                "id": "2/class/网剧",
+                "name": "网剧"
+              },
+              {
+                "id": "2/class/其他",
+                "name": "其他"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "大陆",
+                "香港",
+                "台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "其他"
+              ],
+              "排序": [
+                {
+                  "name": "按最新",
+                  "value": "time"
+                },
+                {
+                  "name": "按最热",
+                  "value": "hits"
+                },
+                {
+                  "name": "按评分",
+                  "value": "score"
+                }
+              ]
+            }
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "children": [],
+            "filters": {
+              "地区": [
+                "大陆",
+                "香港",
+                "台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "其他"
+              ],
+              "排序": [
+                {
+                  "name": "按最新",
+                  "value": "time"
+                },
+                {
+                  "name": "按最热",
+                  "value": "hits"
+                },
+                {
+                  "name": "按评分",
+                  "value": "score"
+                }
+              ]
+            }
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "children": [
+              {
+                "id": "4/area/国产",
+                "name": "国产"
+              },
+              {
+                "id": "4/area/日本",
+                "name": "日本"
+              },
+              {
+                "id": "4/area/欧美",
+                "name": "欧美"
+              },
+              {
+                "id": "4/area/其他",
+                "name": "其他"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "大陆",
+                "香港",
+                "台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "其他"
+              ],
+              "排序": [
+                {
+                  "name": "按最新",
+                  "value": "time"
+                },
+                {
+                  "name": "按最热",
+                  "value": "hits"
+                },
+                {
+                  "name": "按评分",
+                  "value": "score"
+                }
+              ]
+            }
+          }
+        ],
+        "items": {
+          "list": "css:.public-list-box",
+          "fields": {
+            "id": "css:a.public-list-exp@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:a.public-list-exp@attr:title",
+            "poster": "css:img@attr:data-src",
+            "remarks": "css:.public-list-prb@text",
+            "score": "css:.public-prt@text"
+          },
+          "limit": 60,
+          "dedupeBy": "id"
+        },
+        "sections": {
+          "list": "css:div.box-width",
+          "fields": {
+            "name": "css:h4.title-h@text",
+            "items": {
+              "list": "css:.public-list-box",
+              "fields": {
+                "id": "css:a.public-list-exp@attr:href | split(/,-1) | split(.,0)",
+                "title": "css:a.public-list-exp@attr:title",
+                "poster": "css:img@attr:data-src",
+                "remarks": "css:.public-list-prb@text",
+                "score": "css:.public-prt@text"
+              },
+              "limit": 24
+            }
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/index.php/vod/show/id/{catId}[/area/{地区}][/by/{排序}]/page/{page}.html",
+      "extract": {
+        "items": {
+          "list": "css:.public-list-box",
+          "fields": {
+            "id": "css:a.public-list-exp@attr:href | split(/,-1) | split(.,0)",
+            "title": "css:a.public-list-exp@attr:title",
+            "poster": "css:img@attr:data-src",
+            "remarks": "css:.public-list-prb@text",
+            "score": "css:.public-prt@text"
+          }
+        }
+      }
+    },
+    "search": {
+      "url": "/index.php/ajax/suggest?mid=1&wd={keyword}&limit=100",
+      "headers": {
+        "X-Requested-With": "XMLHttpRequest"
+      },
+      "extract": {
+        "items": {
+          "list": "$.list[*]",
+          "fields": {
+            "id": "$.id",
+            "title": "$.name",
+            "poster": "$.pic"
+          }
+        },
+        "pageCount": 1
+      }
+    },
+    "detail": {
+      "url": "/index.php/vod/detail/id/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "re:<title>《([^》]+)》",
+            "poster": "re:data-src=\\\"(https?://[^\\\"]+)\\\""
+          }
+        },
+        "intro": "re:(?:剧情简介|简介)[：:]\\s*(?:<[^>]+>)*([^<]{10,600})",
+        "lines": {
+          "list": "css:.anthology-list-box",
+          "fields": {
+            "name": "威视TV",
+            "episodes": {
+              "list": "css:.anthology-list-play a",
+              "fields": {
+                "name": "text",
+                "id": "attr:href"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "{episodeId}",
+      "headers": {
+        "Referer": "https://weishitv.xyz/"
+      },
+      "extract": {
+        "url": [
+          "playerAaaa",
+          "re:(https?://[^\\\"'\\\\ ]+\\.m3u8[^\\\"'\\\\ ]*) | split(*,0)"
+        ],
+        "format": "hls",
+        "headers": {
+          "Referer": "https://weishitv.xyz/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

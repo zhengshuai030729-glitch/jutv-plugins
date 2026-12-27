@@ -1,0 +1,1033 @@
+{
+  "manifest": {
+    "id": "com.duse0.duse",
+    "name": "91毒舌电影",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "91毒舌电影 duse0.com 声明式 JSON 版：一级+类型二级分类、地区/语言/年份/排序筛选、首页板块、详情多线路选集（sid 分组+线路名配对）、播放页直链（部分线路无直链请换线路）；搜索两段式自动带站内令牌",
+    "minAppVersion": "1.2.9",
+    "permissions": {
+      "domains": [
+        "duse0.com",
+        "*.duse0.com",
+        "*.ffzy-plays50.com",
+        "*.ffzy-online6.com",
+        "*.xluuss.com",
+        "*.bfvvs.com",
+        "*.gsuus.com",
+        "*.ukubf5.com",
+        "*.jisuzyv.com",
+        "*.fengbao15.com",
+        "*.yzzy33-play.vip",
+        "*.yzzy37-play.vip",
+        "*.fengbao14.com",
+        "*.fengbao15.com",
+        "*.phimgood.com",
+        "*.lfthirtytwo.com",
+        "vf.jzxjlj.com",
+        "142.248.99.155",
+        "142.248.99.154",
+        "208.69.102.79"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://www.duse0.com"
+      }
+    ]
+  },
+  "baseUrl": "https://www.duse0.com",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://www.duse0.com/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "1-",
+            "name": "电影",
+            "children": [
+              {
+                "id": "1-剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "1-喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "1-动作",
+                "name": "动作"
+              },
+              {
+                "id": "1-爱情",
+                "name": "爱情"
+              },
+              {
+                "id": "1-恐怖",
+                "name": "恐怖"
+              },
+              {
+                "id": "1-惊悚",
+                "name": "惊悚"
+              },
+              {
+                "id": "1-犯罪",
+                "name": "犯罪"
+              },
+              {
+                "id": "1-科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "1-悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "1-奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "1-冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "1-战争",
+                "name": "战争"
+              },
+              {
+                "id": "1-历史",
+                "name": "历史"
+              },
+              {
+                "id": "1-古装",
+                "name": "古装"
+              },
+              {
+                "id": "1-家庭",
+                "name": "家庭"
+              },
+              {
+                "id": "1-传记",
+                "name": "传记"
+              },
+              {
+                "id": "1-武侠",
+                "name": "武侠"
+              },
+              {
+                "id": "1-歌舞",
+                "name": "歌舞"
+              },
+              {
+                "id": "1-短片",
+                "name": "短片"
+              },
+              {
+                "id": "1-动画",
+                "name": "动画"
+              },
+              {
+                "id": "1-儿童",
+                "name": "儿童"
+              },
+              {
+                "id": "1-职场",
+                "name": "职场"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "中国大陆",
+                "中国香港",
+                "中国台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "澳大利亚",
+                "俄罗斯",
+                "丹麦",
+                "比利时",
+                "瑞典",
+                "挪威",
+                "其他"
+              ],
+              "语言": [
+                "国语",
+                "粤语",
+                "英语",
+                "日语",
+                "韩语",
+                "法语",
+                "其他"
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                {
+                  "name": "10年代",
+                  "value": "2010_2019"
+                },
+                {
+                  "name": "00年代",
+                  "value": "2000_2009"
+                },
+                {
+                  "name": "90年代",
+                  "value": "1990_1999"
+                },
+                {
+                  "name": "80年代",
+                  "value": "1980_1989"
+                },
+                {
+                  "name": "更早",
+                  "value": "0_1979"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "综合",
+                  "value": "1"
+                },
+                {
+                  "name": "最新",
+                  "value": "2"
+                },
+                {
+                  "name": "最热",
+                  "value": "3"
+                },
+                {
+                  "name": "评分",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2-",
+            "name": "连续剧",
+            "children": [
+              {
+                "id": "2-剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "2-爱情",
+                "name": "爱情"
+              },
+              {
+                "id": "2-喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "2-犯罪",
+                "name": "犯罪"
+              },
+              {
+                "id": "2-悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "2-古装",
+                "name": "古装"
+              },
+              {
+                "id": "2-动作",
+                "name": "动作"
+              },
+              {
+                "id": "2-家庭",
+                "name": "家庭"
+              },
+              {
+                "id": "2-惊悚",
+                "name": "惊悚"
+              },
+              {
+                "id": "2-奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "2-美剧",
+                "name": "美剧"
+              },
+              {
+                "id": "2-科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "2-历史",
+                "name": "历史"
+              },
+              {
+                "id": "2-战争",
+                "name": "战争"
+              },
+              {
+                "id": "2-韩剧",
+                "name": "韩剧"
+              },
+              {
+                "id": "2-武侠",
+                "name": "武侠"
+              },
+              {
+                "id": "2-言情",
+                "name": "言情"
+              },
+              {
+                "id": "2-恐怖",
+                "name": "恐怖"
+              },
+              {
+                "id": "2-冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "2-都市",
+                "name": "都市"
+              },
+              {
+                "id": "2-职场",
+                "name": "职场"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "中国大陆",
+                "中国香港",
+                "中国台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "澳大利亚",
+                "俄罗斯",
+                "丹麦",
+                "比利时",
+                "瑞典",
+                "挪威",
+                "其他"
+              ],
+              "语言": [
+                "国语",
+                "粤语",
+                "英语",
+                "日语",
+                "韩语",
+                "法语",
+                "其他"
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                {
+                  "name": "10年代",
+                  "value": "2010_2019"
+                },
+                {
+                  "name": "00年代",
+                  "value": "2000_2009"
+                },
+                {
+                  "name": "90年代",
+                  "value": "1990_1999"
+                },
+                {
+                  "name": "80年代",
+                  "value": "1980_1989"
+                },
+                {
+                  "name": "更早",
+                  "value": "0_1979"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "综合",
+                  "value": "1"
+                },
+                {
+                  "name": "最新",
+                  "value": "2"
+                },
+                {
+                  "name": "最热",
+                  "value": "3"
+                },
+                {
+                  "name": "评分",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "3-",
+            "name": "动漫",
+            "children": [
+              {
+                "id": "3-动态漫画",
+                "name": "动态漫画"
+              },
+              {
+                "id": "3-剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "3-动画",
+                "name": "动画"
+              },
+              {
+                "id": "3-喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "3-冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "3-动作",
+                "name": "动作"
+              },
+              {
+                "id": "3-奇幻",
+                "name": "奇幻"
+              },
+              {
+                "id": "3-科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "3-儿童",
+                "name": "儿童"
+              },
+              {
+                "id": "3-搞笑",
+                "name": "搞笑"
+              },
+              {
+                "id": "3-爱情",
+                "name": "爱情"
+              },
+              {
+                "id": "3-家庭",
+                "name": "家庭"
+              },
+              {
+                "id": "3-短片",
+                "name": "短片"
+              },
+              {
+                "id": "3-热血",
+                "name": "热血"
+              },
+              {
+                "id": "3-益智",
+                "name": "益智"
+              },
+              {
+                "id": "3-悬疑",
+                "name": "悬疑"
+              },
+              {
+                "id": "3-经典",
+                "name": "经典"
+              },
+              {
+                "id": "3-校园",
+                "name": "校园"
+              },
+              {
+                "id": "3-Anime",
+                "name": "Anime"
+              },
+              {
+                "id": "3-运动",
+                "name": "运动"
+              },
+              {
+                "id": "3-亲子",
+                "name": "亲子"
+              },
+              {
+                "id": "3-青春",
+                "name": "青春"
+              },
+              {
+                "id": "3-恋爱",
+                "name": "恋爱"
+              },
+              {
+                "id": "3-武侠",
+                "name": "武侠"
+              },
+              {
+                "id": "3-惊悚",
+                "name": "惊悚"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "中国大陆",
+                "中国香港",
+                "中国台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "澳大利亚",
+                "俄罗斯",
+                "丹麦",
+                "比利时",
+                "瑞典",
+                "挪威",
+                "其他"
+              ],
+              "语言": [
+                "国语",
+                "粤语",
+                "英语",
+                "日语",
+                "韩语",
+                "法语",
+                "其他"
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                {
+                  "name": "10年代",
+                  "value": "2010_2019"
+                },
+                {
+                  "name": "00年代",
+                  "value": "2000_2009"
+                },
+                {
+                  "name": "90年代",
+                  "value": "1990_1999"
+                },
+                {
+                  "name": "80年代",
+                  "value": "1980_1989"
+                },
+                {
+                  "name": "更早",
+                  "value": "0_1979"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "综合",
+                  "value": "1"
+                },
+                {
+                  "name": "最新",
+                  "value": "2"
+                },
+                {
+                  "name": "最热",
+                  "value": "3"
+                },
+                {
+                  "name": "评分",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "4-",
+            "name": "综艺纪录",
+            "children": [
+              {
+                "id": "4-纪录",
+                "name": "纪录"
+              },
+              {
+                "id": "4-真人秀",
+                "name": "真人秀"
+              },
+              {
+                "id": "4-记录",
+                "name": "记录"
+              },
+              {
+                "id": "4-脱口秀",
+                "name": "脱口秀"
+              },
+              {
+                "id": "4-剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "4-历史",
+                "name": "历史"
+              },
+              {
+                "id": "4-喜剧",
+                "name": "喜剧"
+              },
+              {
+                "id": "4-传记",
+                "name": "传记"
+              },
+              {
+                "id": "4-相声",
+                "name": "相声"
+              },
+              {
+                "id": "4-节目",
+                "name": "节目"
+              },
+              {
+                "id": "4-歌舞",
+                "name": "歌舞"
+              },
+              {
+                "id": "4-冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "4-运动",
+                "name": "运动"
+              },
+              {
+                "id": "4-Season",
+                "name": "Season"
+              },
+              {
+                "id": "4-犯罪",
+                "name": "犯罪"
+              },
+              {
+                "id": "4-短片",
+                "name": "短片"
+              },
+              {
+                "id": "4-搞笑",
+                "name": "搞笑"
+              },
+              {
+                "id": "4-晚会",
+                "name": "晚会"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "中国大陆",
+                "中国香港",
+                "中国台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "澳大利亚",
+                "俄罗斯",
+                "丹麦",
+                "比利时",
+                "瑞典",
+                "挪威",
+                "其他"
+              ],
+              "语言": [
+                "国语",
+                "粤语",
+                "英语",
+                "日语",
+                "韩语",
+                "法语",
+                "其他"
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                {
+                  "name": "10年代",
+                  "value": "2010_2019"
+                },
+                {
+                  "name": "00年代",
+                  "value": "2000_2009"
+                },
+                {
+                  "name": "90年代",
+                  "value": "1990_1999"
+                },
+                {
+                  "name": "80年代",
+                  "value": "1980_1989"
+                },
+                {
+                  "name": "更早",
+                  "value": "0_1979"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "综合",
+                  "value": "1"
+                },
+                {
+                  "name": "最新",
+                  "value": "2"
+                },
+                {
+                  "name": "最热",
+                  "value": "3"
+                },
+                {
+                  "name": "评分",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "6-",
+            "name": "短剧",
+            "children": [
+              {
+                "id": "6-王爷太子",
+                "name": "王爷太子"
+              },
+              {
+                "id": "6-霸道总裁",
+                "name": "霸道总裁"
+              },
+              {
+                "id": "6-屌丝逆袭",
+                "name": "屌丝逆袭"
+              },
+              {
+                "id": "6-赘婿系列",
+                "name": "赘婿系列"
+              },
+              {
+                "id": "6-重生系列",
+                "name": "重生系列"
+              },
+              {
+                "id": "6-穿越短剧",
+                "name": "穿越短剧"
+              },
+              {
+                "id": "6-美女总裁",
+                "name": "美女总裁"
+              },
+              {
+                "id": "6-娇妻系列",
+                "name": "娇妻系列"
+              },
+              {
+                "id": "6-龙王系列",
+                "name": "龙王系列"
+              },
+              {
+                "id": "6-都市言情",
+                "name": "都市言情"
+              },
+              {
+                "id": "6-逆袭",
+                "name": "逆袭"
+              },
+              {
+                "id": "6-甜宠",
+                "name": "甜宠"
+              },
+              {
+                "id": "6-虐恋",
+                "name": "虐恋"
+              },
+              {
+                "id": "6-穿越",
+                "name": "穿越"
+              },
+              {
+                "id": "6-重生",
+                "name": "重生"
+              },
+              {
+                "id": "6-剧情",
+                "name": "剧情"
+              },
+              {
+                "id": "6-科幻",
+                "name": "科幻"
+              },
+              {
+                "id": "6-武侠",
+                "name": "武侠"
+              },
+              {
+                "id": "6-爱情",
+                "name": "爱情"
+              },
+              {
+                "id": "6-动作",
+                "name": "动作"
+              },
+              {
+                "id": "6-战争",
+                "name": "战争"
+              },
+              {
+                "id": "6-冒险",
+                "name": "冒险"
+              },
+              {
+                "id": "6-其它",
+                "name": "其它"
+              }
+            ],
+            "filters": {
+              "地区": [
+                "中国大陆",
+                "中国香港",
+                "中国台湾",
+                "美国",
+                "英国",
+                "法国",
+                "德国",
+                "日本",
+                "韩国",
+                "印度",
+                "泰国",
+                "西班牙",
+                "意大利",
+                "加拿大",
+                "澳大利亚",
+                "俄罗斯",
+                "丹麦",
+                "比利时",
+                "瑞典",
+                "挪威",
+                "其他"
+              ],
+              "语言": [
+                "国语",
+                "粤语",
+                "英语",
+                "日语",
+                "韩语",
+                "法语",
+                "其他"
+              ],
+              "年份": [
+                "2026",
+                "2025",
+                "2024",
+                "2023",
+                "2022",
+                "2021",
+                "2020",
+                {
+                  "name": "10年代",
+                  "value": "2010_2019"
+                },
+                {
+                  "name": "00年代",
+                  "value": "2000_2009"
+                },
+                {
+                  "name": "90年代",
+                  "value": "1990_1999"
+                },
+                {
+                  "name": "80年代",
+                  "value": "1980_1989"
+                },
+                {
+                  "name": "更早",
+                  "value": "0_1979"
+                }
+              ],
+              "排序": [
+                {
+                  "name": "综合",
+                  "value": "1"
+                },
+                {
+                  "name": "最新",
+                  "value": "2"
+                },
+                {
+                  "name": "最热",
+                  "value": "3"
+                },
+                {
+                  "name": "评分",
+                  "value": "4"
+                }
+              ]
+            }
+          }
+        ],
+        "items": {
+          "list": "css:.module-item",
+          "fields": {
+            "id": "css:a.v-item@attr:href | split(/,-1) | split(.,0)",
+            "title": "re:v-item-title\">([^<]+)< | trim",
+            "poster": "css:img:not(#noneCoverImg)@attr:data-original | absUrl || css:img:not(#noneCoverImg)@attr:src | absUrl",
+            "remarks": "css:.v-item-bottom span@text"
+          }
+        },
+        "sections": {
+          "list": "css:.section-box",
+          "fields": {
+            "name": "css:.section-header-title@text",
+            "items": {
+              "list": "css:.module-item",
+              "fields": {
+                "id": "css:a.v-item@attr:href | split(/,-1) | split(.,0)",
+                "title": "re:v-item-title\">([^<]+)< | trim",
+                "poster": "css:img:not(#noneCoverImg)@attr:data-original | absUrl || css:img:not(#noneCoverImg)@attr:src | absUrl",
+                "remarks": "css:.v-item-bottom span@text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/show/{catId}-{地区|default()}-{语言|default()}-{年份|default()}-{排序|default(3)}-{page}.html",
+      "extract": {
+        "items": {
+          "list": "css:.module-item",
+          "fields": {
+            "id": "css:a.v-item@attr:href | split(/,-1) | split(.,0)",
+            "title": "re:v-item-title\">([^<]+)< | trim",
+            "poster": "css:img:not(#noneCoverImg)@attr:data-original | absUrl || css:img:not(#noneCoverImg)@attr:src | absUrl",
+            "remarks": "css:.v-item-bottom span@text"
+          }
+        }
+      }
+    },
+    "search": {
+      "steps": [
+        {
+          "url": "/",
+          "extract": {
+            "t": "re:name=\"t\" value=\"([^\"]+)\""
+          }
+        },
+        {
+          "url": "/search?k={keyword}&t={t|urlEncode}",
+          "extract": {
+            "items": {
+              "list": "css:a.search-result-item",
+              "fields": {
+                "id": "attr:href | split(/,-1) | split(.,0)",
+                "title": "css:.search-result-item-pic img:first-child@attr:title | trim",
+                "poster": "css:.search-result-item-pic img:first-child@attr:data-original | absUrl"
+              }
+            },
+            "pageCount": 1
+          }
+        }
+      ]
+    },
+    "detail": {
+      "url": "/detail/{id}.html",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "re:<title>([^<\\-]+)-",
+            "poster": "css:.detail-pic img@attr:data-original | prefix(https://www.duse0.com)"
+          }
+        },
+        "intro": "re:(?:剧情简介|简介)[：:]\\s*(?:<[^>]+>)*([^<]{10,600})",
+        "lines": {
+          "groupBy": "/play/\\d+-(\\d+)-",
+          "names": "css:.source-item-label@text",
+          "episodes": {
+            "list": "css:.episode-list a",
+            "fields": {
+              "name": "text | trim",
+              "id": "attr:href"
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "{episodeId}",
+      "headers": {
+        "Referer": "https://www.duse0.com/"
+      },
+      "extract": {
+        "url": [
+          "playerAaaa",
+          "re:(https?://[^\\\"'\\\\ ]+\\.m3u8[^\\\"'\\\\ ]*) | split(*,0)"
+        ],
+        "format": "hls",
+        "headers": {
+          "Referer": "https://www.duse0.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}

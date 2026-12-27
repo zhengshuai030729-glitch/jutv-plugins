@@ -2,12 +2,14 @@
 {
   "id": "com.hanjudada.hanju",
   "name": "韩剧达达",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "apiVersion": 1,
   "type": "js",
   "author": "JuTV",
-  "description": "韩剧达达 hanjudada.com 公开页面插件：韩剧一级+年份二级分类、详情选集、首页真实板块（连载更新/各年份韩剧），播放页 m3u8 直链；搜索可能触发站点验证",
-  "minAppVersion": "1.2.0",
+  "description": "韩剧达达 hanjudada.com 公开页面插件：韩剧一级+年份二级分类、详情选集、首页真实板块（连载更新/各年份韩剧），播放页 m3u8 直链；搜索走站内 suggest 接口（搜索页被 Cloudflare 验证拦截，与请求头无关）",
+  "minAppVersion": "1.2.9",
+  "baseUrl": "https://hanjudada.com",
+  "mirrors": ["https://www.hanjudada.com"],
   "permissions": {
     "domains": [
       "hanjudada.com",
@@ -222,15 +224,19 @@ function category(catId,page,filters){
 }
 function search(keyword,page){
   if(!keyword) return {items:[],page:page,pageCount:1,total:0};
-  if(SITE.mode==="cms") return cmsPage(cmsGet("ac=detail&wd="+encodeURIComponent(keyword)+"&pg="+page),page);
-  var path=SITE.searchUrl.replace("{kw}",encodeURIComponent(keyword)).replace("{page}",page);
-  if(SITE.searchToken){
-    var homeBody=get("/");
-    var tm=homeBody.match(/name="t" value="([^"]+)"/);
-    if(tm) path+="&t="+encodeURIComponent(tm[1]);
-  }
-  var items=parseItems(get(path));
-  return {items:items,page:page,pageCount:items.length?0:page,total:0};
+  // 搜索页被 Cloudflare 人机验证拦截（任何请求头组合均 403，已实测），
+  // 改用站内公开 suggest JSON 接口（搜索框联想同款）：/index.php/ajax/suggest?mid=1&wd=&limit=
+  // 该接口忽略 page 参数，limit 可放大；一次取 100 条作单页返回。
+  if(page>1) return {items:[],page:page,pageCount:1,total:0};
+  var url=BASE+"/index.php/ajax/suggest?mid=1&wd="+encodeURIComponent(keyword)+"&limit=100";
+  var r=http.get(url,{headers:{"User-Agent":UA,"Referer":BASE+"/","X-Requested-With":"XMLHttpRequest"}});
+  if(r.status!==200) throw new Error(SITE.name+"搜索接口请求失败 HTTP "+r.status+"，请稍后重试或换源");
+  var d;
+  try{d=JSON.parse(r.body);}catch(e){throw new Error(SITE.name+"搜索接口返回异常，站点可能改版");}
+  var items=(d.list||[]).map(function(v){
+    return {id:String(v.id),title:v.name||"",poster:v.pic?abs(v.pic):""};
+  }).filter(function(it){return it.id&&it.title;});
+  return {items:items,page:1,pageCount:1,total:d.total||items.length};
 }
 function detail(vodId){
   if(SITE.mode==="cms"){
