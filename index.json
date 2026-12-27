@@ -1,0 +1,116 @@
+{
+  "name": "聚视 TV 插件仓库",
+  "description": "11个插件（二级分类+首页板块sections版，威视/Animoe搜索修复1.0.3）：南瓜1.0.3、威视1.0.3、Animoe1.0.3、其余1.0.2。url为临时托管链接，2026-12-29过期，导入后存本地不受影响；旧链接作废。",
+  "plugins": [
+    {
+      "id": "cn.vcinema.pumpkin",
+      "name": "南瓜电影",
+      "version": "1.0.3",
+      "type": "js",
+      "author": "JuTV",
+      "description": "南瓜电影 v.vcinema.cn 公开接口插件：分类/搜索/详情/选集，播放需会员或登录时如实报错",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/vcinema.js",
+      "sha256": "e157d22c4e1f091345b40b26beed8dc3da55fb2d763687f5f83705b3512933ef"
+    },
+    {
+      "id": "cc.nbyy.mud",
+      "name": "泥巴影院",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "泥巴影院 nbyy.cc 公开页面插件：电影/电视剧/综艺/动漫分类、搜索、详情选集，播放为公开 m3u8 直链",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/nbyy.js",
+      "sha256": "9356b86906fc67a2056fac02bbb7abe20b77794b4cd4102a237b48acc6ce0c21"
+    },
+    {
+      "id": "in.nnyy.nunu",
+      "name": "努努影院",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "努努影院 nnyy.in 公开页面插件：电影/电视剧/综艺/动漫分类、搜索、详情选集，播放为公开 m3u8 直链",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/nnyy.js",
+      "sha256": "6d87efc27b46a36a687607d4edcd5d6307803ed7a0c675eeaf9475ee119464bd"
+    },
+    {
+      "id": "com.xifanys.xifan",
+      "name": "稀饭影视",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "稀饭影视 xifanys.com 标准 MacCMS 接口插件：分类/搜索/详情/选集，m3u8 直链优先",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/xifanys.js",
+      "sha256": "eb20461621cf093ddb8fd938b4661ff70c9280693b558afa89632ab8eb5585d4"
+    },
+    {
+      "id": "xyz.weishitv.wei",
+      "name": "威视TV",
+      "version": "1.0.3",
+      "type": "js",
+      "author": "JuTV",
+      "description": "威视TV weishitv.xyz 公开页面插件（MacCMS 前端）：分类/详情/选集，播放页 m3u8 直链；搜索可能触发站点验证",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/weishitv.js",
+      "sha256": "ae3cc6d24eabdf34858c4be5a20e0f6bb80acd8d4de6ecdbbdc0b990c1b48b7e"
+    },
+    {
+      "id": "com.duse0.duse",
+      "name": "91毒舌电影",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "91毒舌电影 duse0.com 公开页面插件：分类/搜索/详情/选集，播放页 m3u8 直链",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/duse.js",
+      "sha256": "9a79a10cb694ee144dd58327f66450069a9efb28c5205e8210832200cd1b2506"
+    },
+    {
+      "id": "org.animoe.anime",
+      "name": "Animoe动漫",
+      "version": "1.0.3",
+      "type": "js",
+      "author": "JuTV",
+      "description": "Animoe动漫 animoe.org 公开页面插件：连载/完结/剧场版分类、详情选集，播放页 m3u8 直链；搜索需站点安全验证",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/animoe.js",
+      "sha256": "e83737bdfe4172d4c88504397070411a067b6c93c637edc4494fd637181ed011"
+    },
+    {
+      "id": "com.hanjudada.hanju",
+      "name": "韩剧达达",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "韩剧达达 hanjudada.com 公开页面插件：韩剧分类/详情/选集，播放页 m3u8 直链；搜索可能触发站点验证",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/hanjudada.js",
+      "sha256": "d05d0e0f0ff8dff50c72df2f849a707110553ef7fe96ca882fe497389661e4fe"
+    },
+    {
+      "id": "org.archive.movies",
+      "name": "Internet Archive 影库",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "Internet Archive 公开影库：经典电影/动画/电视，公开文件直链播放",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/archive.js",
+      "sha256": "b5b588e5d18315099b72a5a27f4be9edc43e4b7a60ba6360e4753ffbabdd118d"
+    },
+    {
+      "id": "gov.nasa.images",
+      "name": "NASA 影像库",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "NASA Image and Video Library 公开 API：太空影像视频直链播放",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/nasa.js",
+      "sha256": "cda6d5edd3fe92b71d9310517cd2ccd7694ed4f7b0169372ed2db8289a5f5a0c"
+    },
+    {
+      "id": "org.wikimedia.commons",
+      "name": "Wikimedia Commons",
+      "version": "1.0.2",
+      "type": "js",
+      "author": "JuTV",
+      "description": "维基共享资源公开视频：自然/海洋/太空等自由版权视频，含转码直链",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/wikimedia.js",
+      "sha256": "53c3f551236d553372deb5fe5eb0d0e47f1c760bc88945401cf7094db8cf85b1"
+    }
+  ]
+}
