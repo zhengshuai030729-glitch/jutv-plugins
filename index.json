@@ -1,6 +1,6 @@
 {
   "name": "聚视 TV 插件仓库",
-  "description": "11个插件（二级分类+首页板块sections版，威视/Animoe搜索修复1.0.3）：南瓜1.0.3、威视1.0.3、Animoe1.0.3、其余1.0.2。url为临时托管链接，2026-12-29过期，导入后存本地不受影响；旧链接作废。",
+  "description": "21个插件：原11个 + 导航站新10个（看片狂人/金牌影院/Destiny TV/ZIP0/girigiri爱动漫/AGE动漫/哔哩哔哩/AcFun/樱之空动漫/央视网），二级分类+首页板块版。",
   "plugins": [
     {
       "id": "cn.vcinema.pumpkin",
@@ -111,6 +111,106 @@
       "description": "维基共享资源公开视频：自然/海洋/太空等自由版权视频，含转码直链",
       "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/wikimedia.js",
       "sha256": "53c3f551236d553372deb5fe5eb0d0e47f1c760bc88945401cf7094db8cf85b1"
+    },
+    {
+      "id": "fun.kpkuang.kp",
+      "name": "看片狂人",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "看片狂人 kpkuang.fun 公开页面插件：一级+子分类二级（vodtype 页真实筛选链接）、年份/地区筛选、首页真实板块（热门影视/近期推荐/追剧日历/最新视频/本周热门），搜索走站内快搜接口（kpdata esearch），详情多线路选集，播放页 embed 配置取 m3u8 直链（VIP解析/超清等 iframe 线路无直链，请换线路）；分类列表优先 vodshow 分页，被站点 Cloudflare 验证拦截时回退 vodtype 落地页（仅第一页）",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/kpkuang.js",
+      "sha256": "dcee165900c7dad222133ae8a5518dbe53ecae57ee6f35f68d3150ae8246fba0"
+    },
+    {
+      "id": "com.crs84e.jinpai",
+      "name": "金牌影院",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "金牌影院 x8kb9k8.com（跳转 crs84e.com）公开页面插件：一级+类型二级分类、地区/年份/语言筛选、首页真实板块（正在热播/最新电影/最新电视剧/最新综艺/最新动漫/最新短剧）、搜索、详情选集，播放走站内公开签名接口取 m3u8 直链（游客取免登录清晰度，蓝光/高清需登录不在插件内绕过）",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/jinpai.js",
+      "sha256": "3caae5c3e6131554c406a91f9e2977bae3dd1e5f070da162e62f6f82bea0f315"
+    },
+    {
+      "id": "top.tvfans.destiny",
+      "name": "Destiny TV",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "Destiny TV tvfans.top 公开页面插件：一级+子分类二级、类型/年份/排序筛选、首页真实板块（正在热播/最新上架/热度排行/电影/电视剧/综艺/动漫/短剧）、搜索、详情选集，播放接口为 RSA+AES-256-GCM 加密响应，插件内纯 JS 解密取 m3u8 直链（需登录/积分/VIP 的影片如实报错，不绕过）",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/tvfans.js",
+      "sha256": "fd347c6ad18e475bd78bac617ef65e9331770190974b8ed3b99597019a6eb04f"
+    },
+    {
+      "id": "com.zip0.www",
+      "name": "ZIP0",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "ZIP0 zip0.com 公开接口插件：官方 OpenAPI 搜索/正在热播 + 分类页 SSR 列表（一级频道+类型二级）+ 观看页选集 m3u8 直链。限制：搜索接口不返回海报；其他播放线路需站内动态加载，详情只给当前线路；地区/年份筛选为站内动态按钮，插件以类型二级替代",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/zip0.js",
+      "sha256": "af8bedfe6d00e9446a8b1a05d7c5b2bb91c6432093fc011489edfec23d9bed65"
+    },
+    {
+      "id": "com.girigirilove.ani",
+      "name": "girigiri爱动漫",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "girigiri爱动漫公开接口插件：日番/美番/剧场版/真人番剧/BD副音轨/演唱会一级+类型二级分类、年份/季度/排序筛选、首页日番/剧场版/美番板块、搜索、详情多线路选集（简中/繁中）、m3u8/mp4 直链+弹幕",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/girigiri.js",
+      "sha256": "48c29c05734bcdb76b42b2b04605fd220c3df662d03dd4a621d167af45cbf11f"
+    },
+    {
+      "id": "io.agedm.age",
+      "name": "AGE动漫",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "AGE动漫 agedm.io 公开页面插件：TV/剧场版/OVA一级+类型二级分类、地区/年份/季度/状态/排序筛选、首页本周放送/最近更新板块、搜索、详情多线路选集（非凡/暴风/无尽/红牛/计算云，西瓜线为WASM加密不展示），播放页解析 m3u8 直链",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/agedm.js",
+      "sha256": "a62d4033a020f173c63b7b05fa40cd632cab01f555fdeb71b75461c7d07b12d2"
+    },
+    {
+      "id": "com.bilibili.www",
+      "name": "哔哩哔哩",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "B站公开接口插件：分区/子分区、综合热门与分区最新板块、搜索、详情分P、公开 playurl 直链（未登录最高720P；大会员/付费/地区限制如实报错不绕登录）",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/bilibili.js",
+      "sha256": "1a91c6964c22ff92308affae6308fe97a785d212346e7b6e752d5cbadf0900f4"
+    },
+    {
+      "id": "cn.acfun.www",
+      "name": "AcFun",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "AcFun 公开接口插件：频道/子频道、频道排行榜板块（日/周/月榜筛选）、搜索、详情分P、播放页 ksPlayJson m3u8 直链；排行榜单页最多取100条本地分页",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/acfun.js",
+      "sha256": "7f4c4346111d02f3d32acb1c07139981b2e5e403e606612156ce05d18a6516e2"
+    },
+    {
+      "id": "cc.skr2.www",
+      "name": "樱之空动漫",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "樱之空动漫 skr2.cc 公开页面插件（MacCMS 前端）：桜漫/桜歌/桜剧/影视/桜学一级+二级、首页热播/排行榜板块、详情多线路选集、播放页 player_aaaa 直链；搜索/播放页可能触发站内人机验证（插件不绕验证码，如实报错）",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/skr2.js",
+      "sha256": "b107e5650f1a331ad4fb50cda687d45b6449c0e3a9eeac382d82cc618273b6b7"
+    },
+    {
+      "id": "com.cctv.tv",
+      "name": "央视网",
+      "version": "1.0.0",
+      "type": "js",
+      "author": "JuTV",
+      "description": "央视网 CCTV 节目官网公开接口：栏目大全（分类/频道二级）/栏目最新期数选集/视频搜索/HLS 直链播放。选集为栏目最新 60 期（新→旧）。",
+      "url": "https://raw.githubusercontent.com/zhengshuai030729-glitch/jutv-plugins/main/cctv.js",
+      "sha256": "507027969b812c89a0677bb9e4e90fe0f1714f211442074ad7b3e8aee104ed22"
     }
   ]
 }
