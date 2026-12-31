@@ -211,6 +211,16 @@
       "description": "央视网 CCTV 节目官网公开接口：栏目大全（分类/频道二级）/栏目最新期数选集/视频搜索/HLS 直链播放。选集为栏目最新 60 期（新→旧）。",
       "url": "https://cdn.jsdelivr.net/gh/zhengshuai030729-glitch/jutv-plugins@main/cctv.js",
       "sha256": "507027969b812c89a0677bb9e4e90fe0f1714f211442074ad7b3e8aee104ed22"
+    },
+    {
+      "id": "com.pornhub.www",
+      "name": "Pornhub (18+)",
+      "version": "1.0.0",
+      "type": "json",
+      "author": "JuTV",
+      "description": "18+ 成人插件：Pornhub 公开页面声明式解析，分类/搜索/详情/公开 HLS 直链；会员/付费/地区限制如实报错不绕登录。规范无 adult 字段，暂以名称与描述标注 18+，客户端无年龄确认与默认隐藏机制，导入即显示，请自行保管设备。",
+      "url": "https://cdn.jsdelivr.net/gh/zhengshuai030729-glitch/jutv-plugins@main/pornhub.json",
+      "sha256": "520b6b69f6dacf6ff09ebb6858623c5eb6739ccfd2f4a8292fc184c8d3a69a99"
     }
   ]
 }

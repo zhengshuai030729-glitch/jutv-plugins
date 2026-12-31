@@ -1,0 +1,935 @@
+{
+  "manifest": {
+    "id": "com.pornhub.www",
+    "name": "Pornhub (18+)",
+    "version": "1.0.0",
+    "apiVersion": 1,
+    "type": "json",
+    "author": "JuTV",
+    "description": "18+ 成人插件：Pornhub 公开页面声明式解析，分类/搜索/详情/公开 HLS 直链；会员/付费/地区限制如实报错不绕登录。规范无 adult 字段，暂以名称与描述标注 18+，客户端无年龄确认与默认隐藏机制，导入即显示，请自行保管设备。",
+    "minAppVersion": "1.2.9",
+    "baseUrl": "https://www.pornhub.com",
+    "mirrors": [
+      "https://cn.pornhub.com",
+      "https://de.pornhub.com"
+    ],
+    "permissions": {
+      "domains": [
+        "pornhub.com",
+        "*.pornhub.com",
+        "*.phncdn.com"
+      ],
+      "cookie": true,
+      "storage": false
+    },
+    "config": [
+      {
+        "key": "baseUrl",
+        "label": "站点地址",
+        "type": "text",
+        "default": "https://www.pornhub.com"
+      }
+    ]
+  },
+  "baseUrl": "https://www.pornhub.com",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+    "Referer": "https://www.pornhub.com/"
+  },
+  "requests": {
+    "home": {
+      "url": "/",
+      "extract": {
+        "categories": [
+          {
+            "id": "o=ht",
+            "name": "热门",
+            "children": [
+              {
+                "id": "c=27&o=ht",
+                "name": "Lesbian"
+              },
+              {
+                "id": "c=29&o=ht",
+                "name": "MILF"
+              },
+              {
+                "id": "c=35&o=ht",
+                "name": "Anal"
+              },
+              {
+                "id": "c=65&o=ht",
+                "name": "Threesome"
+              },
+              {
+                "id": "c=28&o=ht",
+                "name": "Mature"
+              },
+              {
+                "id": "c=17&o=ht",
+                "name": "Ebony"
+              },
+              {
+                "id": "c=111&o=ht",
+                "name": "Japanese"
+              },
+              {
+                "id": "c=8&o=ht",
+                "name": "Big Tits"
+              },
+              {
+                "id": "c=24&o=ht",
+                "name": "Public"
+              },
+              {
+                "id": "c=10&o=ht",
+                "name": "Bondage"
+              },
+              {
+                "id": "c=15&o=ht",
+                "name": "Creampie"
+              },
+              {
+                "id": "c=80&o=ht",
+                "name": "Gangbang"
+              },
+              {
+                "id": "c=22&o=ht",
+                "name": "Masturbation"
+              },
+              {
+                "id": "c=69&o=ht",
+                "name": "Squirt"
+              },
+              {
+                "id": "c=6&o=ht",
+                "name": "BBW"
+              },
+              {
+                "id": "c=492&o=ht",
+                "name": "Solo Female"
+              },
+              {
+                "id": "c=115&o=ht",
+                "name": "Exclusive"
+              },
+              {
+                "id": "c=25&o=ht",
+                "name": "Interracial"
+              },
+              {
+                "id": "c=59&o=ht",
+                "name": "Small Tits"
+              },
+              {
+                "id": "c=3&o=ht",
+                "name": "Amateur"
+              },
+              {
+                "id": "c=1&o=ht",
+                "name": "Asian"
+              },
+              {
+                "id": "c=4&o=ht",
+                "name": "Big Ass"
+              },
+              {
+                "id": "c=9&o=ht",
+                "name": "Blonde"
+              },
+              {
+                "id": "c=13&o=ht",
+                "name": "Blowjob"
+              },
+              {
+                "id": "c=102&o=ht",
+                "name": "Brazilian"
+              },
+              {
+                "id": "c=11&o=ht",
+                "name": "Brunette"
+              },
+              {
+                "id": "c=57&o=ht",
+                "name": "Compilation"
+              },
+              {
+                "id": "c=241&o=ht",
+                "name": "Cosplay"
+              },
+              {
+                "id": "c=242&o=ht",
+                "name": "Cuckold"
+              },
+              {
+                "id": "c=16&o=ht",
+                "name": "Cumshot"
+              },
+              {
+                "id": "c=20&o=ht",
+                "name": "Handjob"
+              },
+              {
+                "id": "c=21&o=ht",
+                "name": "Hardcore"
+              },
+              {
+                "id": "c=103&o=ht",
+                "name": "Korean"
+              },
+              {
+                "id": "c=26&o=ht",
+                "name": "Latina"
+              },
+              {
+                "id": "c=78&o=ht",
+                "name": "Massage"
+              },
+              {
+                "id": "c=41&o=ht",
+                "name": "POV"
+              },
+              {
+                "id": "c=522&o=ht",
+                "name": "Romantic"
+              },
+              {
+                "id": "c=33&o=ht",
+                "name": "Striptease"
+              },
+              {
+                "id": "c=23&o=ht",
+                "name": "Toys"
+              },
+              {
+                "id": "c=138&o=ht",
+                "name": "Verified Amateurs"
+              },
+              {
+                "id": "c=482&o=ht",
+                "name": "Verified Couples"
+              },
+              {
+                "id": "c=139&o=ht",
+                "name": "Verified Models"
+              },
+              {
+                "id": "c=61&o=ht",
+                "name": "Webcam"
+              },
+              {
+                "id": "c=2&o=ht",
+                "name": "Orgy"
+              },
+              {
+                "id": "c=53&o=ht",
+                "name": "Party"
+              },
+              {
+                "id": "c=31&o=ht",
+                "name": "Reality"
+              },
+              {
+                "id": "c=99&o=ht",
+                "name": "Russian"
+              },
+              {
+                "id": "c=92&o=ht",
+                "name": "Solo Male"
+              }
+            ]
+          },
+          {
+            "id": "o=mr",
+            "name": "最新",
+            "children": [
+              {
+                "id": "c=27&o=mr",
+                "name": "Lesbian"
+              },
+              {
+                "id": "c=29&o=mr",
+                "name": "MILF"
+              },
+              {
+                "id": "c=35&o=mr",
+                "name": "Anal"
+              },
+              {
+                "id": "c=65&o=mr",
+                "name": "Threesome"
+              },
+              {
+                "id": "c=28&o=mr",
+                "name": "Mature"
+              },
+              {
+                "id": "c=17&o=mr",
+                "name": "Ebony"
+              },
+              {
+                "id": "c=111&o=mr",
+                "name": "Japanese"
+              },
+              {
+                "id": "c=8&o=mr",
+                "name": "Big Tits"
+              },
+              {
+                "id": "c=24&o=mr",
+                "name": "Public"
+              },
+              {
+                "id": "c=10&o=mr",
+                "name": "Bondage"
+              },
+              {
+                "id": "c=15&o=mr",
+                "name": "Creampie"
+              },
+              {
+                "id": "c=80&o=mr",
+                "name": "Gangbang"
+              },
+              {
+                "id": "c=22&o=mr",
+                "name": "Masturbation"
+              },
+              {
+                "id": "c=69&o=mr",
+                "name": "Squirt"
+              },
+              {
+                "id": "c=6&o=mr",
+                "name": "BBW"
+              },
+              {
+                "id": "c=492&o=mr",
+                "name": "Solo Female"
+              },
+              {
+                "id": "c=115&o=mr",
+                "name": "Exclusive"
+              },
+              {
+                "id": "c=25&o=mr",
+                "name": "Interracial"
+              },
+              {
+                "id": "c=59&o=mr",
+                "name": "Small Tits"
+              },
+              {
+                "id": "c=3&o=mr",
+                "name": "Amateur"
+              },
+              {
+                "id": "c=1&o=mr",
+                "name": "Asian"
+              },
+              {
+                "id": "c=4&o=mr",
+                "name": "Big Ass"
+              },
+              {
+                "id": "c=9&o=mr",
+                "name": "Blonde"
+              },
+              {
+                "id": "c=13&o=mr",
+                "name": "Blowjob"
+              },
+              {
+                "id": "c=102&o=mr",
+                "name": "Brazilian"
+              },
+              {
+                "id": "c=11&o=mr",
+                "name": "Brunette"
+              },
+              {
+                "id": "c=57&o=mr",
+                "name": "Compilation"
+              },
+              {
+                "id": "c=241&o=mr",
+                "name": "Cosplay"
+              },
+              {
+                "id": "c=242&o=mr",
+                "name": "Cuckold"
+              },
+              {
+                "id": "c=16&o=mr",
+                "name": "Cumshot"
+              },
+              {
+                "id": "c=20&o=mr",
+                "name": "Handjob"
+              },
+              {
+                "id": "c=21&o=mr",
+                "name": "Hardcore"
+              },
+              {
+                "id": "c=103&o=mr",
+                "name": "Korean"
+              },
+              {
+                "id": "c=26&o=mr",
+                "name": "Latina"
+              },
+              {
+                "id": "c=78&o=mr",
+                "name": "Massage"
+              },
+              {
+                "id": "c=41&o=mr",
+                "name": "POV"
+              },
+              {
+                "id": "c=522&o=mr",
+                "name": "Romantic"
+              },
+              {
+                "id": "c=33&o=mr",
+                "name": "Striptease"
+              },
+              {
+                "id": "c=23&o=mr",
+                "name": "Toys"
+              },
+              {
+                "id": "c=138&o=mr",
+                "name": "Verified Amateurs"
+              },
+              {
+                "id": "c=482&o=mr",
+                "name": "Verified Couples"
+              },
+              {
+                "id": "c=139&o=mr",
+                "name": "Verified Models"
+              },
+              {
+                "id": "c=61&o=mr",
+                "name": "Webcam"
+              },
+              {
+                "id": "c=2&o=mr",
+                "name": "Orgy"
+              },
+              {
+                "id": "c=53&o=mr",
+                "name": "Party"
+              },
+              {
+                "id": "c=31&o=mr",
+                "name": "Reality"
+              },
+              {
+                "id": "c=99&o=mr",
+                "name": "Russian"
+              },
+              {
+                "id": "c=92&o=mr",
+                "name": "Solo Male"
+              }
+            ]
+          },
+          {
+            "id": "o=tr",
+            "name": "最高评分",
+            "children": [
+              {
+                "id": "c=27&o=tr",
+                "name": "Lesbian"
+              },
+              {
+                "id": "c=29&o=tr",
+                "name": "MILF"
+              },
+              {
+                "id": "c=35&o=tr",
+                "name": "Anal"
+              },
+              {
+                "id": "c=65&o=tr",
+                "name": "Threesome"
+              },
+              {
+                "id": "c=28&o=tr",
+                "name": "Mature"
+              },
+              {
+                "id": "c=17&o=tr",
+                "name": "Ebony"
+              },
+              {
+                "id": "c=111&o=tr",
+                "name": "Japanese"
+              },
+              {
+                "id": "c=8&o=tr",
+                "name": "Big Tits"
+              },
+              {
+                "id": "c=24&o=tr",
+                "name": "Public"
+              },
+              {
+                "id": "c=10&o=tr",
+                "name": "Bondage"
+              },
+              {
+                "id": "c=15&o=tr",
+                "name": "Creampie"
+              },
+              {
+                "id": "c=80&o=tr",
+                "name": "Gangbang"
+              },
+              {
+                "id": "c=22&o=tr",
+                "name": "Masturbation"
+              },
+              {
+                "id": "c=69&o=tr",
+                "name": "Squirt"
+              },
+              {
+                "id": "c=6&o=tr",
+                "name": "BBW"
+              },
+              {
+                "id": "c=492&o=tr",
+                "name": "Solo Female"
+              },
+              {
+                "id": "c=115&o=tr",
+                "name": "Exclusive"
+              },
+              {
+                "id": "c=25&o=tr",
+                "name": "Interracial"
+              },
+              {
+                "id": "c=59&o=tr",
+                "name": "Small Tits"
+              },
+              {
+                "id": "c=3&o=tr",
+                "name": "Amateur"
+              },
+              {
+                "id": "c=1&o=tr",
+                "name": "Asian"
+              },
+              {
+                "id": "c=4&o=tr",
+                "name": "Big Ass"
+              },
+              {
+                "id": "c=9&o=tr",
+                "name": "Blonde"
+              },
+              {
+                "id": "c=13&o=tr",
+                "name": "Blowjob"
+              },
+              {
+                "id": "c=102&o=tr",
+                "name": "Brazilian"
+              },
+              {
+                "id": "c=11&o=tr",
+                "name": "Brunette"
+              },
+              {
+                "id": "c=57&o=tr",
+                "name": "Compilation"
+              },
+              {
+                "id": "c=241&o=tr",
+                "name": "Cosplay"
+              },
+              {
+                "id": "c=242&o=tr",
+                "name": "Cuckold"
+              },
+              {
+                "id": "c=16&o=tr",
+                "name": "Cumshot"
+              },
+              {
+                "id": "c=20&o=tr",
+                "name": "Handjob"
+              },
+              {
+                "id": "c=21&o=tr",
+                "name": "Hardcore"
+              },
+              {
+                "id": "c=103&o=tr",
+                "name": "Korean"
+              },
+              {
+                "id": "c=26&o=tr",
+                "name": "Latina"
+              },
+              {
+                "id": "c=78&o=tr",
+                "name": "Massage"
+              },
+              {
+                "id": "c=41&o=tr",
+                "name": "POV"
+              },
+              {
+                "id": "c=522&o=tr",
+                "name": "Romantic"
+              },
+              {
+                "id": "c=33&o=tr",
+                "name": "Striptease"
+              },
+              {
+                "id": "c=23&o=tr",
+                "name": "Toys"
+              },
+              {
+                "id": "c=138&o=tr",
+                "name": "Verified Amateurs"
+              },
+              {
+                "id": "c=482&o=tr",
+                "name": "Verified Couples"
+              },
+              {
+                "id": "c=139&o=tr",
+                "name": "Verified Models"
+              },
+              {
+                "id": "c=61&o=tr",
+                "name": "Webcam"
+              },
+              {
+                "id": "c=2&o=tr",
+                "name": "Orgy"
+              },
+              {
+                "id": "c=53&o=tr",
+                "name": "Party"
+              },
+              {
+                "id": "c=31&o=tr",
+                "name": "Reality"
+              },
+              {
+                "id": "c=99&o=tr",
+                "name": "Russian"
+              },
+              {
+                "id": "c=92&o=tr",
+                "name": "Solo Male"
+              }
+            ]
+          },
+          {
+            "id": "o=mv",
+            "name": "最多观看",
+            "children": [
+              {
+                "id": "c=27&o=mv",
+                "name": "Lesbian"
+              },
+              {
+                "id": "c=29&o=mv",
+                "name": "MILF"
+              },
+              {
+                "id": "c=35&o=mv",
+                "name": "Anal"
+              },
+              {
+                "id": "c=65&o=mv",
+                "name": "Threesome"
+              },
+              {
+                "id": "c=28&o=mv",
+                "name": "Mature"
+              },
+              {
+                "id": "c=17&o=mv",
+                "name": "Ebony"
+              },
+              {
+                "id": "c=111&o=mv",
+                "name": "Japanese"
+              },
+              {
+                "id": "c=8&o=mv",
+                "name": "Big Tits"
+              },
+              {
+                "id": "c=24&o=mv",
+                "name": "Public"
+              },
+              {
+                "id": "c=10&o=mv",
+                "name": "Bondage"
+              },
+              {
+                "id": "c=15&o=mv",
+                "name": "Creampie"
+              },
+              {
+                "id": "c=80&o=mv",
+                "name": "Gangbang"
+              },
+              {
+                "id": "c=22&o=mv",
+                "name": "Masturbation"
+              },
+              {
+                "id": "c=69&o=mv",
+                "name": "Squirt"
+              },
+              {
+                "id": "c=6&o=mv",
+                "name": "BBW"
+              },
+              {
+                "id": "c=492&o=mv",
+                "name": "Solo Female"
+              },
+              {
+                "id": "c=115&o=mv",
+                "name": "Exclusive"
+              },
+              {
+                "id": "c=25&o=mv",
+                "name": "Interracial"
+              },
+              {
+                "id": "c=59&o=mv",
+                "name": "Small Tits"
+              },
+              {
+                "id": "c=3&o=mv",
+                "name": "Amateur"
+              },
+              {
+                "id": "c=1&o=mv",
+                "name": "Asian"
+              },
+              {
+                "id": "c=4&o=mv",
+                "name": "Big Ass"
+              },
+              {
+                "id": "c=9&o=mv",
+                "name": "Blonde"
+              },
+              {
+                "id": "c=13&o=mv",
+                "name": "Blowjob"
+              },
+              {
+                "id": "c=102&o=mv",
+                "name": "Brazilian"
+              },
+              {
+                "id": "c=11&o=mv",
+                "name": "Brunette"
+              },
+              {
+                "id": "c=57&o=mv",
+                "name": "Compilation"
+              },
+              {
+                "id": "c=241&o=mv",
+                "name": "Cosplay"
+              },
+              {
+                "id": "c=242&o=mv",
+                "name": "Cuckold"
+              },
+              {
+                "id": "c=16&o=mv",
+                "name": "Cumshot"
+              },
+              {
+                "id": "c=20&o=mv",
+                "name": "Handjob"
+              },
+              {
+                "id": "c=21&o=mv",
+                "name": "Hardcore"
+              },
+              {
+                "id": "c=103&o=mv",
+                "name": "Korean"
+              },
+              {
+                "id": "c=26&o=mv",
+                "name": "Latina"
+              },
+              {
+                "id": "c=78&o=mv",
+                "name": "Massage"
+              },
+              {
+                "id": "c=41&o=mv",
+                "name": "POV"
+              },
+              {
+                "id": "c=522&o=mv",
+                "name": "Romantic"
+              },
+              {
+                "id": "c=33&o=mv",
+                "name": "Striptease"
+              },
+              {
+                "id": "c=23&o=mv",
+                "name": "Toys"
+              },
+              {
+                "id": "c=138&o=mv",
+                "name": "Verified Amateurs"
+              },
+              {
+                "id": "c=482&o=mv",
+                "name": "Verified Couples"
+              },
+              {
+                "id": "c=139&o=mv",
+                "name": "Verified Models"
+              },
+              {
+                "id": "c=61&o=mv",
+                "name": "Webcam"
+              },
+              {
+                "id": "c=2&o=mv",
+                "name": "Orgy"
+              },
+              {
+                "id": "c=53&o=mv",
+                "name": "Party"
+              },
+              {
+                "id": "c=31&o=mv",
+                "name": "Reality"
+              },
+              {
+                "id": "c=99&o=mv",
+                "name": "Russian"
+              },
+              {
+                "id": "c=92&o=mv",
+                "name": "Solo Male"
+              }
+            ]
+          }
+        ],
+        "items": {
+          "list": "css:li.pcVideoListItem",
+          "limit": 60,
+          "dedupeBy": "id",
+          "fields": {
+            "id": "attr:data-video-vkey",
+            "title": "css:a.linkVideoThumb@attr:title | trim",
+            "poster": "css:img@attr:src | absUrl",
+            "remarks": "css:.duration@text | trim"
+          }
+        },
+        "sections": {
+          "list": "css:div.sectionWrapper",
+          "fields": {
+            "name": "css:h1@text | trim || css:h2@text | trim",
+            "items": {
+              "list": "css:li.pcVideoListItem",
+              "limit": 24,
+              "dedupeBy": "id",
+              "fields": {
+                "id": "attr:data-video-vkey",
+                "title": "css:a.linkVideoThumb@attr:title | trim",
+                "poster": "css:img@attr:src | absUrl",
+                "remarks": "css:.duration@text | trim"
+              }
+            }
+          }
+        }
+      }
+    },
+    "category": {
+      "url": "/video?{catId}&page={page}",
+      "extract": {
+        "items": {
+          "list": "css:li.pcVideoListItem",
+          "limit": 60,
+          "dedupeBy": "id",
+          "fields": {
+            "id": "attr:data-video-vkey",
+            "title": "css:a.linkVideoThumb@attr:title | trim",
+            "poster": "css:img@attr:src | absUrl",
+            "remarks": "css:.duration@text | trim"
+          }
+        }
+      }
+    },
+    "search": {
+      "url": "/video/search?search={keyword}&page={page}",
+      "extract": {
+        "items": {
+          "list": "css:li.pcVideoListItem",
+          "limit": 60,
+          "dedupeBy": "id",
+          "fields": {
+            "id": "attr:data-video-vkey",
+            "title": "css:a.linkVideoThumb@attr:title | trim",
+            "poster": "css:img@attr:src | absUrl",
+            "remarks": "css:.duration@text | trim"
+          }
+        }
+      }
+    },
+    "detail": {
+      "url": "/view_video.php?viewkey={id}",
+      "extract": {
+        "item": {
+          "fields": {
+            "title": "css:h1.title@text | trim || re:property=\"og:title\" content=\"([^\"]+)\"",
+            "poster": "re:property=\"og:image\" content=\"([^\"]+)\""
+          }
+        },
+        "lines": {
+          "list": "css:html",
+          "fields": {
+            "name": "Pornhub",
+            "episodes": {
+              "list": "css:title",
+              "fields": {
+                "name": "播放",
+                "id": "{id}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "play": {
+      "url": "/view_video.php?viewkey={episodeId}",
+      "extract": {
+        "url": "re:\"videoUrl\":\"(https:[^\"]+\\.m3u8[^\"]*)\" | replace(\\/,/)",
+        "format": "hls",
+        "headers": {
+          "Referer": "https://www.pornhub.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+        }
+      }
+    }
+  }
+}
